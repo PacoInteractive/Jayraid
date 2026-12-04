@@ -2,6 +2,18 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.14.0 · 04.12.2026 · Floating island
+
+New: the launcher and every new world now open with a floating island cut from the real world, lit and drawn like the game itself. Its columns rise one by one out of the dark, then grass and trees grow and the sea fills up. Changed: the game no longer leads you through a story. There is no story question, goal panel or golden beam anymore, and everything in the world is yours to discover in any order. Changed: smoother frames near castle ruins and the fallen sabre.
+
+## Beta 1.13.3 · 29.11.2026 · Sound on every PC
+
+Fixed: the game now has sound on every PC, also without OpenAL installed. Changed: if the game ever closes by itself, it saves a crash report and tells you where it is. Changed: the game and the launcher run on a newer, supported version of .NET, and the launcher updates itself without a helper script and no longer unpacks files into your temp folder.
+
+## Beta 1.13.2 · 28.11.2026 · Clean install
+
+Fixed: Windows Defender no longer removes the game while installing. Fixed: the launcher no longer crashes with a message about launcher.json.
+
 ## Beta 1.13.1 · 27.11.2026 · No false alarm
 
 Fixed: Windows Defender no longer mistakes the game for a trojan and no longer removes it while installing.
