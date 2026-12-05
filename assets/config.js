@@ -4,6 +4,10 @@
 window.JAYRAID = {
   testerApi: "https://jayraid-tester.jayraid-tester.workers.dev",
   preview: "play/",
+  // turnstile: Site-Key von Cloudflare Turnstile (leer: ohne Pruefung). Nur zusammen mit dem
+  // Geheimnis TURNSTILE im Worker setzen, sonst lehnt er jeden Klick ab. Dazu in index.html die
+  // Content-Security-Policy um https://challenges.cloudflare.com erweitern (script-src und frame-src).
+  turnstile: "",
   // discord: der Einladungslink (leer: Reiter, Banner und Fusszeilen-Link verschwinden)
   discord: "https://discord.gg/SNkbBtUwEf"
 };
