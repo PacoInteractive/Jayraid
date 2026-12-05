@@ -142,6 +142,40 @@
     setTimeout(function () { document.getElementById("done-launcher").click(); }, 700);
   }
 
+  // Eine Zufallsmarke, die dieser Browser behaelt: wer noch einmal klickt, bekommt denselben Code
+  // zurueck statt eines zweiten Platzes. Ohne Speicher (privates Fenster) gilt sie fuer diesen Besuch.
+  function mark() {
+    var m = null;
+    try { m = localStorage.getItem("jayraid-platz"); } catch (e) { /* kein Speicher */ }
+    if (m && /^[A-Za-z0-9_-]{16,64}$/.test(m)) return m;
+    var bytes = new Uint8Array(18);
+    crypto.getRandomValues(bytes);
+    m = btoa(String.fromCharCode.apply(null, bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    try { localStorage.setItem("jayraid-platz", m); } catch (e) { /* kein Speicher */ }
+    return m;
+  }
+
+  // Cloudflare Turnstile (config.js, turnstile: Site-Key; leer: ohne Pruefung).
+  var check = null;
+  if (cfg.turnstile && api) {
+    var box = document.createElement("div");
+    box.id = "turnstile";
+    claim.parentNode.insertBefore(box, claim);
+    window.jayraidTurnstile = function () {
+      window.turnstile.render("#turnstile", { sitekey: cfg.turnstile, theme: "dark", callback: function (t) { check = t; } });
+    };
+    var ts = document.createElement("script");
+    ts.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=jayraidTurnstile";
+    ts.async = true;
+    document.head.appendChild(ts);
+  }
+
+  var refusals = {
+    anschluss: "This connection already has its tester places. If you lost your code, open this page in the browser you used before.",
+    warten: "Many people are joining right now. Please try again in a few minutes.",
+    pruefung: "Please complete the check above the button and try again."
+  };
+
   if (!api) {
     // Noch kein Zaehler eingerichtet: die Plaetze sind noch nicht offen.
     showCells(50, 50);
@@ -155,12 +189,20 @@
       .catch(function () { countEl.textContent = ""; });
     claim.addEventListener("click", function () {
       claim.disabled = true;
-      fetch(api + "/platz", { method: "POST" })
+      fetch(api + "/platz", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ marke: mark(), turnstile: check || undefined })
+      })
         .then(function (r) { return r.json(); })
         .then(function (r) {
           if (r.code) done(r);
           else if (r.fehler === "voll") full(r.gesamt || 50);
-          else { claim.disabled = false; textEl.textContent = "Something went wrong. Please try again."; }
+          else {
+            claim.disabled = false;
+            textEl.textContent = refusals[r.fehler] || "Something went wrong. Please try again.";
+            if (r.fehler === "pruefung" && window.turnstile) { check = null; window.turnstile.reset("#turnstile"); }
+          }
         })
         .catch(function () { claim.disabled = false; textEl.textContent = "No connection. Please try again in a moment."; });
     });
