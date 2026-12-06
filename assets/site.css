@@ -29,6 +29,8 @@ h3 { font-size: 16px; margin: 20px 0 2px; }
   text-shadow: 2px 2px 0 #111, -1px -1px 0 #777;
 }
 .logo:hover { text-decoration: none; }
+/* Der Schriftzug aus Waben (assets/logo.svg), mit hartem Schatten wie die Hex-Schrift */
+.logo img { display: block; height: 44px; width: auto; filter: drop-shadow(2px 2px 0 #111); }
 .bar nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .bar nav a { color: #fff; font-weight: bold; font-size: 17px; text-shadow: 1px 1px 0 #000; }
 
@@ -90,6 +92,7 @@ footer { margin-top: 60px; padding-top: 14px; padding-bottom: 30px; border-top: 
   .cols { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; }
   .shots { grid-template-columns: 1fr; }
   .logo { font-size: 26px; }
+  .logo img { height: 38px; }
   td:first-child { white-space: normal; }
 }
 
