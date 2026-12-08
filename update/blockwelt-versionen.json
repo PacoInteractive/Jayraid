@@ -1,6 +1,6 @@
 {
   "spiel": "Jayraid",
-  "erstellt": "2026-12-08T22:12:59.3161716+01:00",
+  "erstellt": "2026-12-08T22:30:52.4792091+01:00",
   "neueste": "2026-12-08-fotos",
   "versionen": [
     {
@@ -9,7 +9,7 @@
       "datum": "04.12.2026",
       "neu": "Schwebende Insel: Neu: der Launcher und jede neue Welt zeigen beim Start eine schwebende Insel aus der echten Welt, mit Licht, Wasser und Gras wie im Spiel. Ihre Saeulen steigen einzeln aus dem Dunkel auf, dann wachsen Gras und Baeume, und das Meer laeuft voll. Geaendert: das Spiel fuehrt dich nicht mehr durch eine Geschichte. Es gibt keine Frage, keine Zieltafel und keinen goldenen Strahl mehr, alles in der Welt laesst sich frei und in jeder Reihenfolge entdecken. Geaendert: fluessigeres Bild in der Naehe von Burgruinen und dem gefallenen Saebel.",
       "paket": "2026-12-04-insel.jpak",
-      "paketSha256": "ab8150372b26db83c292fe3f2490805e6657625850ae71852ee8f77d7d749dab",
+      "paketSha256": "5ee08379a58ec3fd9fa332f8c79aef35a03ecf6ea623061494b03354efe459ba",
       "groesse": 43208126,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -232,7 +232,7 @@
       "datum": "07.12.2026",
       "neu": "Bergquellen und Wabenwellen: Neu: in neuen Welten entspringen Quellen in den Felswaenden der Berge, und ihr Wasser laeuft den ganzen Hang hinunter bis ins Tal. Auch Wasser, das du selbst an einen Hang setzt, kommt jetzt unten an. Neu: ueber das Wasser laufen sechseckige Wellen, und wer von weit oben hineinspringt, wirft eine Krone aus Tropfen und eine Wassersaeule auf. Neu: im Regen und im Schnee bleiben Tropfen und Schneeflocken auf dem Bild kleben und rinnen wieder ab. Neu: faellt der letzte Stamm eines Baumes, faellt auch seine Krone herunter. Geaendert: Fluesse laufen mit dem Gelaende bergab statt ueber Daemme. Geaendert: in der freien Kamera regnet es und klingt es dort, wo die Kamera ist. Behoben: Gras und Laub aus den Frostgegenden behalten ihren Reif, wo immer du sie setzt. Behoben: keine halbierten Waben mehr auf den Seiten der Bloecke. Behoben: Regen faellt nicht mehr durch Bloecke.",
       "paket": "2026-12-07-bergwasser.jpak",
-      "paketSha256": "bb985e9bc8083bd4cabaa34fa3a3537843dd0d1fa6dac9c82ecce3b650adf101",
+      "paketSha256": "b002591da824e956390a5e7dd7eb61ebfeed459d0676e8766bd3ac681fe1c427",
       "groesse": 43250806,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -455,7 +455,7 @@
       "datum": "07.12.2026",
       "neu": "Natuerliche Wasserfaelle: Behoben: Wasserfaelle werden nicht mehr als Treppe aus Erde und Gras gebaut. In neuen Welten liegt an steilen Haengen nur noch ein einzelner Wasserblock, und sein Wasser laeuft von selbst den Hang hinunter. Geaendert: Fluesse bekommen keine aufgeschuetteten Ufer mehr. Behoben: Quellen laufen sofort an, sobald du in ihre Naehe kommst.",
       "paket": "2026-12-07-quellblock.jpak",
-      "paketSha256": "d64fdb14a7fb207aa92fb95d271bb82f4b366025b592b043f9d1ce541a9e8c6b",
+      "paketSha256": "aac6a8a8cd9f39497d725e77ed942e825e3dd631ddc785730e9c45221c00d72b",
       "groesse": 43257466,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -678,7 +678,7 @@
       "datum": "08.12.2026",
       "neu": "Fotos: Neu: F12 macht ein Foto der Welt, ohne Anzeige. Vor dir faellt ein bunter Fotoblock herunter; sammle ihn auf und setz ihn irgendwo hin, dann zerspringt er und dein Foto liegt im Launcher. Neu: im Launcher zeigt der Reiter FOTOS deine Fotos, gross per Klick, zum Herunterladen und Loeschen, und auf Wunsch loescht er sie nach einer Woche bis einem Jahr von selbst.",
       "paket": "2026-12-08-fotos.jpak",
-      "paketSha256": "cd0301f32cf52afa91e0d44f6f31424d8840fad700463adda2f292c0fe406725",
+      "paketSha256": "1a410292cd1021dd4b85f3bae5bd8532542270885cb23393580ad3b6c7abbb37",
       "groesse": 43279355,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -897,10 +897,10 @@
     }
   ],
   "launcher": {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "paket": "Jayraid-Launcher.zip",
-    "paketSha256": "25677ca9db2576045902d2fa7f51628e56a10d4982c3d4a79301f79ebba0181a",
-    "groesse": 60638809
+    "paketSha256": "e8fa388c16eaa260fbdf52f04cc387695de5e438cf67355d36dc11eb16caa5b0",
+    "groesse": 60725040
   },
   "medien": [
     {
