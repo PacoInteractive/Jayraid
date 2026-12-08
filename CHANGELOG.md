@@ -2,6 +2,18 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.16.0 · 08.12.2026 · Photos
+
+New: press F12 to take a photo of the world, without the HUD. A colourful photo block falls in front of you; pick it up and place it anywhere, it bursts and your photo appears in the launcher. New: the PHOTOS tab in the launcher shows your photos, large with a click, ready to download or delete, and if you like it deletes them on its own after a week up to a year.
+
+## Beta 1.15.1 · 07.12.2026 · Natural waterfalls
+
+Fixed: waterfalls are no longer built as a staircase of dirt and grass. In new worlds, steep slopes only get a single water block, and its water finds its own way down. Changed: rivers no longer get raised banks. Fixed: springs start flowing as soon as you come near them.
+
+## Beta 1.15.0 · 07.12.2026 · Mountain springs and hex waves
+
+New: in new worlds, springs break out of the mountain cliffs and their water runs all the way down the slope into the valley. Water you place on a slope yourself now reaches the bottom too. New: hexagonal waves roll across the water, and a jump from high up throws a crown of drops and a column of water. New: in rain and snow, drops and snowflakes stick to your view and then run off. New: when the last trunk block of a tree falls, its crown comes down too. Changed: rivers now follow the land downhill instead of running over dams. Changed: in the free camera, rain and sound are where the camera is. Fixed: grass and leaves from the frost regions keep their frost wherever you place them. Fixed: no more halved hex pixels on the sides of blocks. Fixed: rain no longer falls through blocks.
+
 ## Beta 1.14.0 · 04.12.2026 · Floating island
 
 New: the launcher and every new world now open with a floating island cut from the real world, lit and drawn like the game itself. Its columns rise one by one out of the dark, then grass and trees grow and the sea fills up. Changed: the game no longer leads you through a story. There is no story question, goal panel or golden beam anymore, and everything in the world is yours to discover in any order. Changed: smoother frames near castle ruins and the fallen sabre.
