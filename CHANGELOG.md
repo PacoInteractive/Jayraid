@@ -2,6 +2,10 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.16.1 · 09.12.2026 · Fullscreen with F2
+
+New: Jayraid opens in fullscreen, and F2 switches between window and fullscreen at any time. Changed: in the window the white title bar is gone, the world reaches the top edge, with dark window buttons like in the launcher. Changed: the news in the start menu are up to date, in English and German. Fixed: while you play, the launcher no longer says "Starting" but shows that the game is running.
+
 ## Beta 1.16.0 · 08.12.2026 · Photos
 
 New: press F12 to take a photo of the world, without the HUD. A colourful photo block falls in front of you; pick it up and place it anywhere, it bursts and your photo appears in the launcher. New: the PHOTOS tab in the launcher shows your photos, large with a click, ready to download or delete, and if you like it deletes them on its own after a week up to a year.
