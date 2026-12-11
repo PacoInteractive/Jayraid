@@ -2,6 +2,26 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.18.0 · 10.12.2026 · New settings window
+
+Changed: the settings window is new. Tabs on the left, switches and honeycomb sliders instead of arrows, and on the right what each setting does and how many frames it costs. Values that differ from the graphics preset carry an orange mark and go back with one click.
+
+## Beta 1.17.3 · 09.12.2026 · Altar without suffocating
+
+Fixed: after /nekro the camera froze, you stood inside the altar and suffocated, and every new world afterwards put you in the same spot underground. Now you stand free on the altar step, the camera follows again, and a new world always starts at its own spawn.
+
+## Beta 1.17.2 · 09.12.2026 · Necro command finds the altar
+
+Fixed: the /nekro command often said there was no sabre on an altar nearby in new worlds. It now jumps to the nearest untouched altar whenever none is close enough.
+
+## Beta 1.17.1 · 09.12.2026 · Whole hexagons on the stages
+
+Changed: on the start stages every spark, star, bird and ash flake, however small, is now a whole hexagon, and the Challenge hearts are built hexagon by hexagon side by side.
+
+## Beta 1.17.0 · 09.12.2026 · Living start stages
+
+New: the small stages in the start menu now each tell a story. Sandbox: a whole day, a tree grows, the builder builds a house block by block, in the evening windows and a torch light up, at night stars and fireflies. Adventure: a sabre duel on the beach at sunset with sparks, a jump attack and a chest full of gold. Challenge: rune stones crash down under the blood moon, divers attack from both sides, a red bolt strikes, and in the end the moon turns pale again.
+
 ## Beta 1.16.1 · 09.12.2026 · Fullscreen with F2
 
 New: Jayraid opens in fullscreen, and F2 switches between window and fullscreen at any time. Changed: in the window the white title bar is gone, the world reaches the top edge, with dark window buttons like in the launcher. Changed: the news in the start menu are up to date, in English and German. Fixed: while you play, the launcher no longer says "Starting" but shows that the game is running.
