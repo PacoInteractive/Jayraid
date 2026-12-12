@@ -2,6 +2,62 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.24.3 · 12.12.2026 · New verdicts
+
+New: more verdicts on the death screen, from common up to legendary.
+
+## Beta 1.24.2 · 12.12.2026 · Water keeps flowing
+
+Fixed: water stopped on steps instead of flowing on. Water that falls down a step now lands with full strength and runs on down the slope, also water from the sea, a lake or a bucket. Fixed: water high in the mountains and deep underground often just stood still. Changed: a pit or crater below sea level that reaches the sea now fills up layer by layer to sea level.
+
+## Beta 1.24.1 · 12.12.2026 · Verdicts cleaned up
+
+Changed: verdicts that felt too far fetched are gone. Common verdicts now also include complete sentences, not only combined ones.
+
+## Beta 1.24.0 · 12.12.2026 · Tens of thousands of verdicts
+
+New: the verdict on the death screen now has a rarity, from common and uncommon through rare (one in 10 deaths), epic (one in 50) and legendary (one in 200) to mythic (one in 2000). It shows in colour next to the verdict, and from epic upwards a bell rings. There are more than 46,000 different verdicts, for every cause of death, for your numbers and for special moments, like surviving exactly 42 seconds. New: the Share button copies the verdict with its rarity and puts a picture of the death screen in your photo album. Changed: Back to worlds on the death screen is now just Worlds.
+
+## Beta 1.23.0 · 12.12.2026 · Powder keg
+
+New: the powder keg. The command /kaboom puts one in your hand, you place it like a block, and /fire lights its fuse. It burns and sparks for about three seconds, then the keg blows a big crater into the ground: debris flies, nearby divers are gone and everything that burns around it catches fire. A diver's fire arrow, a cannonball or a fire next to it lights it too, and one keg sets off the next. Wet powder does not burn.
+
+## Beta 1.22.0 · 12.12.2026 · Your last life
+
+New: the death screen shows your last life, from respawning or entering the world until death: how long you survived, how far you wandered, jumps, your biggest drop, blocks smashed and placed, divers defeated, sabre swings, lives lost and hits blocked. Below it sits a verdict, a sarcastic comment about exactly those numbers, a different one every time. Changed: the Game Over lettering is gone.
+
+## Beta 1.21.1 · 12.12.2026 · Long leaps
+
+New: divers now leap as far as you do with a run up, across gaps up to three hexes wide, from island to island and from ledge to ledge, one layer up or up to three down. They never jump higher than you: a wall two blocks high still stops them. Changed: a leaping diver is no longer pushed back by others in mid air, so they no longer drop into the water just before landing.
+
+## Beta 1.21.0 · 12.12.2026 · Enemies find their way
+
+New: divers find their way in a completely new way. They know the paths to you across dozens of hexes, walk around walls to the next gap, find their way through mazes and into houses, climb hills and leap over streams and ditches with a run up, a jump and a landing. Where one gets stuck, they remember the spot and take another way there for a while. When they lose sight of you, they follow your tracks. If they cannot reach you at all, they circle and wait instead of giving up. They spread over different paths instead of queuing in a line. Changed: castaways look further out for wood when none is left around their hut, so they finish building it.
+
+## Beta 1.20.0 · 12.12.2026 · Proper text fields
+
+New: the name, seed and rename fields are proper text fields. Move the cursor with the arrows, Home and End, jump over whole words with Ctrl, select with Shift or the mouse, double click picks a word, and Ctrl+A, C, X and V select, copy, cut and paste. Long names scroll inside the field. When renaming, the old name is already selected. Fixed: Esc while typing started the top world, now it only stops typing.
+
+## Beta 1.19.3 · 12.12.2026 · World list without letter badge
+
+Changed: the orange badge with the first letter is gone from the world list, name and details move to the left.
+
+## Beta 1.19.2 · 12.12.2026 · World list shows every mode
+
+Changed: the world list now shows the mode for sandbox worlds too. Fixed: on long lines the date went missing, now it always stays visible.
+
+## Beta 1.19.1 · 12.12.2026 · World list without Play
+
+Changed: the world list no longer shows "Play" on the right; clicking a world still starts it.
+
+## Beta 1.19.0 · 12.12.2026 · Landscapes in the world list
+
+New: every world in the world list shows a Jayraid landscape behind it, with the text easy to read on top.
+
+## Beta 1.18.1 · 12.12.2026 · Blood moon without hearts
+
+Changed: the challenge stage in the start menu no longer shows hearts in the bottom left.
+
 ## Beta 1.18.0 · 10.12.2026 · New settings window
 
 Changed: the settings window is new. Tabs on the left, switches and honeycomb sliders instead of arrows, and on the right what each setting does and how many frames it costs. Values that differ from the graphics preset carry an orange mark and go back with one click.
