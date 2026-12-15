@@ -2,6 +2,18 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.24.6 · 15.12.2026 · Sharp displays
+
+Changed: the image, the menus and the mouse now use real display pixels everywhere. On high resolution displays the game always fills the whole window and clicks land exactly where you point.
+
+## Beta 1.24.5 · 13.12.2026 · Water and sea
+
+Fixed: water no longer stops at an edge, it always falls down, however far it has already run. Fixed: a stream reaching the edge of the loaded world only continued minutes later. Fixed: whitecaps on the sea sat in a rigid grid, now they break irregularly with the wind. Fixed: waterfalls looked like shiny plastic with long white streaks, now the water runs down them. Fixed: a kind of grass tuft stayed visible far away while the blocks below were already lost in the fog. Changed: new worlds have far fewer rock pillars rising from the sea, and every blue hole has its own shape.
+
+## Beta 1.24.4 · 13.12.2026 · Calm FPS counter
+
+Changed: the top right no longer shows how many blocks are in your inventory. Fixed: the FPS counter no longer flickers, it shows a steady average and stays in place.
+
 ## Beta 1.24.3 · 12.12.2026 · New verdicts
 
 New: more verdicts on the death screen, from common up to legendary.
