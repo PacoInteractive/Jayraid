@@ -82,8 +82,12 @@ export function texImage2D(t, level, internal, w, h, format, type, view) {
     gl.texImage2D(t, level, internal, w, h, 0, format, fixType(internal, type), bytes(view));
 }
 export function texSubImage2D(t, level, x, y, w, h, format, type, view) {
-    gl.texSubImage2D(t, level, x, y, w, h, format, type, bytes(view));
+    let b = bytes(view);
+    if (type === 0x1406) b = new Float32Array(b.buffer, b.byteOffset, b.byteLength >> 2); // FLOAT verlangt ein Float32Array
+    gl.texSubImage2D(t, level, x, y, w, h, format, type, b);
 }
+export function pixelStore(n, v) { gl.pixelStorei(n, v); }
+export function generateMipmap(t) { gl.generateMipmap(t); }
 
 export function bindFramebuffer(t, id) {
     gl.bindFramebuffer(t, at(id));

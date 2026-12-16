@@ -4,6 +4,7 @@
 
 import * as gl from './gl.js';
 import * as al from './al.js';
+import * as store from './store.js';
 
 const canvas = document.getElementById('spiel');
 let api = null, running = false, wantLock = false;
@@ -35,8 +36,9 @@ export function setFullscreen(on) {
     if (on && !document.fullscreenElement) root.requestFullscreen?.().catch(() => api?.FullscreenChanged(false));
     if (!on && document.fullscreenElement) document.exitFullscreen?.();
 }
-// Die Seite mit dem Launcher; index.html kann sie mit window.JAYRAID_TESTER_URL ersetzen.
-export function testerUrl() { return window.JAYRAID_TESTER_URL || ''; }
+// Der Einladungslink; er steht in index.html (window.JAYRAID_DISCORD_URL).
+export function discordUrl() { return window.JAYRAID_DISCORD_URL || ''; }
+export function copy(text) { navigator.clipboard?.writeText(text).catch(() => { }); }
 export function openUrl(url) {
     if (document.pointerLockElement) document.exitPointerLock();
     window.open(url, '_blank', 'noopener');
@@ -122,9 +124,11 @@ export async function boot(progress) {
         .create();
     const exports = await rt.getAssemblyExports('Jayraid');
     const web = exports.Jayraid.Web.WebProgram;
-    // Das Suchen der Insel und das erste Laden der Welt halten die Seite kurz an:
+    // Die gespeicherte Welt und die Einstellungen aus dem Browser holen, bevor das Spiel sie liest.
+    await store.load();
+    // Das erste Laden der Welt haelt die Seite kurz an:
     // vorher noch einmal zeichnen lassen, damit der Splash sagt, was geschieht.
-    window.splashReport?.(.9, 'Generating an island');
+    window.splashReport?.(.9, 'Building the world');
     // (Ein Tab im Hintergrund zeichnet nicht: dann nach kurzer Zeit trotzdem weiter.)
     await new Promise(r => { let go = false; const next = () => { if (!go) { go = true; setTimeout(r, 30); } }; requestAnimationFrame(next); setTimeout(next, 150); });
     rt.runMain();
