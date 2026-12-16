@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jayraid · Browser preview</title>
+<title>Jayraid · Browser edition</title>
 <link rel="icon" href="favicon.ico">
 <style>
   :root { --suit: #111112; --edge: #46464a; --orange: #f08c1e; --ink: #edf4e8; --dim: #aab0aa; }
@@ -22,8 +22,8 @@
 <div id="hinweis"></div>
 <script src="hexfont.js"></script>
 <script>
-  // Wohin "Tester werden" fuehrt: die Seite mit dem Launcher.
-  window.JAYRAID_TESTER_URL = 'https://pacointeractive.github.io/Jayraid/';
+  // Wohin der Discord-Knopf fuehrt: der Einladungslink des Servers.
+  window.JAYRAID_DISCORD_URL = 'https://discord.gg/SNkbBtUwEf';
 
   // ── Der Splash (wie Splash.cs im Launcher), doppelt aufgeloest gezeichnet ──
   (function () {
@@ -66,7 +66,7 @@
       const gapW = window.hexFontMetrics(cap).gap, lx = (W - jay - gapW - raid) / 2;
       hexText('JAY', lx, 196, cap, '#edf4e8');
       hexText('RAID', lx + jay + gapW, 196, cap, '#f08c1e');
-      const sub = de ? 'BROWSER-VORSCHAU' : 'BROWSER PREVIEW', sw = hexText(sub, 0, 0, 13, '', true);
+      const sub = de ? 'BROWSERFASSUNG' : 'BROWSER EDITION', sw = hexText(sub, 0, 0, 13, '', true);
       hexText(sub, (W - sw) / 2, 236, 13, '#f08c1e');
       // Die Ladeleiste: 24 kleine Sechsecke, die sich der Reihe nach fuellen.
       const cells = 24, hr = 6.5, gap = 15.5, x0 = (W - (cells - 1) * gap) / 2;
