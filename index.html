@@ -6,36 +6,58 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.workers.dev https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jayraid</title>
-<meta name="description" content="Jayraid is a voxel game built from hexagons: trader ships, diver camps, blood moon raids and a chained golem. Closed beta with 50 free tester places.">
+<title>Jayraid | Hexagon Voxel Sandbox Game by Paco Interactive</title>
+<meta name="description" content="Jayraid is an indie sandbox game where the whole world is built from hexagons. Explore coasts, caves and trader ships, build anywhere, survive blood moon raids. Free beta for Windows and Mac, or play in your browser.">
 <link rel="canonical" href="https://pacointeractive.github.io/Jayraid/">
 <!-- Vorschau, wenn jemand den Link auf Discord, WhatsApp, Reddit usw. teilt. Bild-Adressen muessen dort vollstaendig sein. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Jayraid">
 <meta property="og:url" content="https://pacointeractive.github.io/Jayraid/">
-<meta property="og:title" content="Jayraid">
-<meta property="og:description" content="A voxel game made of hexagons. Get the launcher here.">
+<meta property="og:title" content="Jayraid | Hexagon voxel sandbox game">
+<meta property="og:description" content="A sandbox world built entirely from hexagons. Free beta for Windows and Mac, or play in your browser.">
 <meta property="og:image" content="https://pacointeractive.github.io/Jayraid/images/start.jpg">
 <meta property="og:image:width" content="2000">
 <meta property="og:image:height" content="1125">
-<meta property="og:image:alt" content="The golem and the divers under a red blood moon">
+<meta property="og:image:alt" content="A giant fallen sabre glowing red in a burning crater under a lightning sky">
 <meta name="twitter:card" content="summary_large_image">
-<!-- Fuer Google: sagt, dass das hier ein Spiel ist. Wird nicht ausgefuehrt, darum keine Ausnahme in den Sicherheitsregeln noetig. -->
+<!-- Fuer Google: Spiel und Studio als zwei verknuepfte Eintraege. Wird nicht ausgefuehrt, darum keine Ausnahme in den Sicherheitsregeln noetig.
+     sameAs nur mit Seiten, die oeffentlich erreichbar sind und sicher zu Jayraid gehoeren. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "VideoGame",
-  "name": "Jayraid",
-  "url": "https://pacointeractive.github.io/Jayraid/",
-  "image": "https://pacointeractive.github.io/Jayraid/images/start.jpg",
-  "description": "A voxel game built from hexagons: trader ships, diver camps, blood moon raids and a chained golem.",
-  "genre": ["Sandbox", "Adventure"],
-  "gamePlatform": "PC",
-  "operatingSystem": "Windows 10, Windows 11",
-  "applicationCategory": "Game",
-  "inLanguage": ["en", "de"],
-  "author": { "@type": "Organization", "name": "Paco Interactive" },
-  "sameAs": ["https://paco-interactive.itch.io/jayraid", "https://github.com/PacoInteractive/Jayraid", "https://discord.gg/SNkbBtUwEf"]
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://pacointeractive.github.io/Jayraid/#game",
+      "name": "Jayraid",
+      "url": "https://pacointeractive.github.io/Jayraid/",
+      "image": "https://pacointeractive.github.io/Jayraid/images/start.jpg",
+      "screenshot": [
+        "https://pacointeractive.github.io/Jayraid/images/shot-1.jpg",
+        "https://pacointeractive.github.io/Jayraid/images/shot-2.jpg",
+        "https://pacointeractive.github.io/Jayraid/images/shot-3.jpg"
+      ],
+      "description": "An indie sandbox game where the whole world is built from hexagons: coasts, caves, trader ships, diver camps and blood moon raids.",
+      "genre": ["Sandbox", "Adventure"],
+      "gamePlatform": ["PC", "Web browser"],
+      "operatingSystem": "Windows 10, Windows 11, macOS 14",
+      "applicationCategory": "Game",
+      "playMode": "SinglePlayer",
+      "inLanguage": ["en", "de"],
+      "author": { "@id": "https://pacointeractive.github.io/Jayraid/#studio" },
+      "publisher": { "@id": "https://pacointeractive.github.io/Jayraid/#studio" },
+      "sameAs": ["https://github.com/PacoInteractive/Jayraid"]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pacointeractive.github.io/Jayraid/#studio",
+      "name": "Paco Interactive",
+      "url": "https://pacointeractive.github.io/Jayraid/",
+      "logo": "https://pacointeractive.github.io/Jayraid/assets/symbol.png",
+      "email": "jayraid.net@gmail.com",
+      "address": { "@type": "PostalAddress", "addressCountry": "CH" }
+    }
+  ]
 }
 </script>
 <meta name="theme-color" content="#111112">
@@ -63,6 +85,7 @@
 <div class="hero" id="play">
   <div class="hero-left">
     <img class="shot" src="images/start.jpg" alt="A giant fallen sabre glowing red in a burning crater under a lightning sky" width="2000" height="1125">
+    <h1 class="title"><span data-hex="22" data-shadow>Jayraid, a sandbox built from hexagons</span></h1>
     <p>Jayraid is a voxel game made of hexagons. Build whatever you like and go wherever you want: diver camps, trader ships, green fires deep in the caves, a golem in a castle ruin. Nobody tells you where to go. Some nights the moon turns red and the divers raid your base. <span class="hl" id="tester-count">50 tester places</span> <a href="changelog.html">Every change here</a>.</p>
   </div>
 
@@ -70,8 +93,8 @@
   <div class="hero-right" id="tester">
     <img class="mark" src="assets/symbol.png" alt="" width="150" height="150">
     <p><button class="buy" id="claim" type="button"><span data-hex="28" data-shadow>Claim a place!</span></button></p>
-    <p id="tester-text">Closed beta, 50 free places. After that Jayraid will most likely be paid.</p>
-    <p><b>Play Jayraid</b> <span id="version">Beta 1.26.0</span><br><span id="tester-os">Windows 10/11 | <a href="play/">In browser</a></span></p>
+    <p id="tester-text">Closed beta, 50 free places.</p>
+    <p><b>Play Jayraid</b> <span id="version">Beta 1.26.0</span><br><span id="tester-os">Windows 10/11 | <a href="mac/">Mac</a> | <a href="play/">In browser</a></span></p>
     <p class="small" id="preview" hidden>All places gone? Try <a id="preview-link" href="#" rel="noopener">the browser preview</a>.</p>
     <div class="done" id="tester-done" hidden>
       <p>You are tester <b id="done-nr">#1</b>. Your code:</p>

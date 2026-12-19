@@ -111,9 +111,10 @@
   if (location.hostname === "localhost" && new URLSearchParams(location.search).get("api")) api = new URLSearchParams(location.search).get("api");
   var claim = document.getElementById("claim");
   if (!claim) return;
-  // Kein Windows (Mac, Linux, Handy): den Hinweis beim Knopf hervorheben, damit niemand aus Versehen einen Platz nimmt.
+  // Weder Windows noch Mac (Linux, Handy, iPad): den Hinweis beim Knopf hervorheben, damit niemand aus Versehen einen Platz nimmt.
   var osNote = document.getElementById("tester-os");
-  if (osNote && !/Win/i.test(navigator.userAgent)) osNote.classList.add("warn");
+  var desktopMac = /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints < 2;
+  if (osNote && !/Win/i.test(navigator.userAgent) && !desktopMac) osNote.classList.add("warn");
   var countEl = document.getElementById("tester-count"), textEl = document.getElementById("tester-text");
   if (cfg.preview) document.getElementById("preview-link").href = cfg.preview;
 

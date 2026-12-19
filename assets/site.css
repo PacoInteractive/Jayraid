@@ -37,6 +37,8 @@ h3 { font-size: 16px; margin: 20px 0 2px; }
 /* Oben: grosses Bild links, Knopf rechts */
 .hero { display: grid; grid-template-columns: 1fr 300px; gap: 40px; margin-top: 36px; }
 .hero-left p { margin-top: 18px; }
+.hero-left .title { margin: 20px 0 0; line-height: 1; }
+.hero-left .title + p { margin-top: 12px; }
 .shot { display: block; border: 1px solid #111; }
 .hl { background: #4c8a2a; color: #e8ffd8; padding: 1px 3px; }
 .hl:empty { display: none; }
