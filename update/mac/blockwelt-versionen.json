@@ -1,24 +1,24 @@
 {
   "spiel": "Jayraid",
-  "erstellt": "2026-12-19T20:09:48.7715654+01:00",
-  "neueste": "2026-12-19-klaenge",
+  "erstellt": "2026-12-20T11:20:10.0356235+01:00",
+  "neueste": "2026-12-20-weihnachtsmuetze",
   "versionen": [
     {
-      "id": "2026-12-19-klaenge",
-      "name": "Beta 1.26.0",
-      "datum": "19.12.2026",
-      "neu": "Neue Klaenge: Geaendert: die Verrotteten stoehnen jetzt mit einer rauen, unruhigen Stimme durch ihren Messinghelm, statt blechern und gleichmaessig. Geaendert: Treffer, Hiebe, eigene Treffer, der Sturz beim Tod und das Aufheben klingen nach Stoff, Leder und Gewicht statt nach einem tiefen Brummton. Neu: Taucher atmen scharf ein, wenn sie ausholen, fauchen vor dem Ausfall und grunzen, wenn du sie triffst.",
-      "paket": "2026-12-19-klaenge-mac.jpak",
-      "paketSha256": "74052edcc4d39c677be0215a2b1efccf1f35334c58fdc7a17f8f381103cdb17d",
-      "groesse": 42055243,
+      "id": "2026-12-20-weihnachtsmuetze",
+      "name": "Beta 1.27.0",
+      "datum": "20.12.2026",
+      "neu": "Feature Friday, Pumpkin Sunday: Nur am Sonntag, 20. Dezember: jeder traegt einen geschnitzten Kuerbis mit einer Weihnachtsmuetze, aus der es schneit, und alle fuenf Minuten wachsen kleine Tannen um dich herum. Neu gegenueber Beta 1.25.0 sind die Muetze und der Schnee.",
+      "paket": "2026-12-20-weihnachtsmuetze-mac.jpak",
+      "paketSha256": "0a1fe92c1304d0022f9d430e17601d7223785de9666e159854f91a784dde3c49",
+      "groesse": 42060482,
       "dateien": {
         "Blockwelt2": "feb6ec6b5682e646458a10cf15e8822714f4b0b54975b09b6c86e545203097c7",
         "Blockwelt2.deps.json": "b473e7ff1ce17bb570b95daf18d34a9fda79b966163305db78e7c6a8d5956601",
-        "Blockwelt2.dll": "5508255869e0bb122bf4315207e16c4a1f728cf9ec1a27fbff0745dc8fa4e3d9",
+        "Blockwelt2.dll": "3cb97431d630404296a24de14ed6b2cb881078cf26fa4bd1d3a63a3d8627475c",
         "Blockwelt2.runtimeconfig.json": "57879d6945b74717f598928bc49c8348a6e8544165a016c7b41a81cb7be4a681",
         "createdump": "5e182d541627bc4b778659b232f40c2215464be3d3ec4b7fe7c84fbb315df718",
         "Jayraid.Core.dll": "7ca3daa3fb3d6b9c7b341ee50e39d5c973e7d716e3b44f21abf262fe650d67f9",
-        "Jayraid.Render.dll": "c40f67513e16691ea310d484a020d32292880ac2ebc626a979792e406b21271a",
+        "Jayraid.Render.dll": "4d946054a46fb083bde34476697bfb1cc756a85b6d2be58cb1f20ace6cfc44e3",
         "libclrgc.dylib": "1a78bf51dd543c1ac232834df8107893cbf64e179117ca5da4d38903362e2c44",
         "libclrgcexp.dylib": "4e885a2b29d06433aa65f74f6521ad0719ad2fdf72cc87e94e648a8e1ad2f7f7",
         "libclrjit.dylib": "27fd7ce43d42de821d2515d750ede03928a1651de0cb73ea3638eb3710d24ca4",
@@ -214,19 +214,19 @@
         "System.Xml.XmlSerializer.dll": "30c5081c08bcfbcdb27bed43e6634014a0bf807f750eba36f9d681fc408e0ef7",
         "System.Xml.XPath.dll": "33d39d58e8171202206a06097fbb7636120da6e63abdd559433948f685cee553",
         "System.Xml.XPath.XDocument.dll": "ac0c13b69f50f5addd477d4f902f74cf0fc976e9da7ba275c36a9ab05886e084",
-        "version.txt": "207d32fc65b5ee3c38b993b7fade3a8d0e23905d62d4378c6cf4f9fef3a36828",
+        "version.txt": "3f28e341c0a8ccaa08aca499916b203060fd1775eb835fe134e6839681a193ca",
         "WindowsBase.dll": "d9b68fb78f401ed57cde8a5592c943446351e6fd43fa260637a2aa2a69394a56"
       },
       "eigenerOrdner": true,
-      "nr": 2,
-      "nameEn": "Beta 1.26.0",
-      "neuEn": "New sounds: Changed: the rotten now groan with a rough, uneven voice through their brass helmets instead of a tinny, steady drone. Changed: hits, swings, getting hit, falling at death and picking things up now sound like cloth, leather and weight instead of a deep hum. New: divers draw a sharp breath when they wind up, snarl before they lunge and grunt when you hit them.",
+      "nr": 3,
+      "nameEn": "Beta 1.27.0",
+      "neuEn": "Feature Friday, Pumpkin Sunday: Only on Sunday, 20 December: everyone wears a carved pumpkin with a Christmas hat on top, snow falls from the hat, and little fir trees grow around you every five minutes. New since Beta 1.25.0 are the hat and the snow.",
       "verschluesselt": true,
-      "zipSha256": "dd89b1fb07849d1ad6d3134159d9c8ffafb49ef4c85797eea6570ebe42c504fc"
+      "zipSha256": "301447247897f0960b1ba41c5d03d2ad5600a51ce8e0c87df03a78a69b4b3131"
     }
   ],
   "launcher": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "paket": "",
     "paketSha256": "",
     "groesse": 0
