@@ -23,6 +23,7 @@
       <a href="index.html#game"><span data-hex="14" data-shadow>Game</span></a>
       <a href="play/"><span data-hex="14" data-shadow>Play</span></a>
       <a href="changelog.html"><span data-hex="14" data-shadow>Changelog</span></a>
+      <a href="account.html"><span data-hex="14" data-shadow>Account</span></a>
       <a href="https://discord.gg/SNkbBtUwEf" data-discord target="_blank" rel="noopener"><span data-hex="14" data-shadow>Community</span></a>
     </nav>
   </div>
@@ -43,6 +44,7 @@
   <h3><span data-hex="13">This website</span></h3>
   <p>The site is hosted on GitHub Pages. Like any web server, GitHub sees your IP address when you open a page and keeps it in its logs for security. I don't get those logs. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub's privacy statement</a>.</p>
   <p>The site saves nothing in your browser, with one exception: if you play the browser version, your world and your settings are kept in your browser so you can continue later. They are not sent anywhere, and clearing the site data in your browser deletes them.</p>
+  <p>If you sign in on the <a href="account.html">account page</a>, your browser keeps your sign in so you stay signed in. It is removed when you sign out.</p>
 
   <h3><span data-hex="13">Claiming a tester place</span></h3>
   <p>When you claim a place, the site asks a small server at Cloudflare for a code. It stores your place number, the time, and a scrambled fingerprint of your IP address, so that clicking twice gives you the same code instead of a second place. The IP address itself is not stored and can't be read back from the fingerprint.</p>
@@ -52,10 +54,10 @@
   <p>While you play, the game tells the same Cloudflare server every five minutes how long you played and which version you have. It sends a random number that the game picks on its first start, so I can count players without knowing who they are. No IP address, no name, nothing about your PC is stored. You can turn this off in the game under Options, Game, "Anonymous statistics".</p>
 
   <h3><span data-hex="13">The online account</span></h3>
-  <p>You don&#39;t need an account to play. If you want one, you sign in with Discord in the launcher. Jayraid only asks Discord for your user ID, your name and your profile picture. It never sees your Discord password, your e-mail address or your messages.</p>
-  <p>The account server runs at Cloudflare. It stores your Discord user ID, the ID of your profile picture, your player name, when the account was made, when you were last in the launcher or playing, whether your friends may see that, your friends and friend requests, and your Jayraid key or tester code if you have one (encrypted). For every PC you are signed in on it keeps a scrambled fingerprint of the sign in, the system name and when it was last used. It stores no IP address and nothing else about your PC.</p>
+  <p>You don&#39;t need an account to play. If you want one, you sign in with Discord in the launcher or on the <a href="account.html">account page</a> of this site. Both are the same account. Jayraid only asks Discord for your user ID, your name and your profile picture. It never sees your Discord password, your e-mail address or your messages.</p>
+  <p>The account server runs at Cloudflare. It stores your Discord user ID, the ID of your profile picture, your player name, when the account was made, when you were last in the launcher or playing, whether your friends may see that, your friends and friend requests, and your Jayraid key or tester code if you have one (encrypted). For every PC or browser you are signed in on it keeps a scrambled fingerprint of the sign in, the system name and when it was last used. It stores no IP address and nothing else about your PC.</p>
   <p>Everyone signed in can find you by your player name and see your name and picture. Only your friends see when you are online, and only if you leave that switched on. Your key and tester code only go back to you.</p>
-  <p>Everything stays until you delete the account. A sign in on a PC that isn&#39;t used for 90 days ends by itself. In the launcher you can change your name, hide your online status, sign out on all PCs and delete the account, which removes all of the above at once.</p>
+  <p>Everything stays until you delete the account. A sign in that isn&#39;t used for 90 days ends by itself. In the launcher or on the account page you can change your name, hide your online status, sign out on all PCs and delete the account, which removes all of the above at once.</p>
 
   <h3><span data-hex="13">Your status in Discord</span></h3>
   <p>If Discord runs on your PC, the game tells the Discord app that you play Jayraid, in which mode and what is going on, like a blood moon. This goes straight from the game to the Discord app on your PC, not to me, and Discord shows it to your friends there. You can turn it off in the game under Options, Game, "Discord status".</p>
@@ -71,7 +73,7 @@
 
 <footer class="wrap">
   <p>© 2026 Paco Interactive · <a href="LICENSE">License</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:jayraid.net@gmail.com">Contact</a> · Only download the launcher from this page.</p>
-  <p>Jayraid on <a href="https://paco-interactive.itch.io/jayraid">itch.io</a> · <a href="https://www.indiedb.com/games/jayraid">IndieDB</a> · <a href="https://www.igdb.com/games/jayraid">IGDB</a> · <a href="https://gamejolt.com/games/jayraid/1132622">Game Jolt</a> · <a href="https://www.reddit.com/r/Jayraid/">Reddit</a></p>
+  <p>Jayraid on <a href="https://paco-interactive.itch.io/jayraid">itch.io</a> · <a href="https://www.indiedb.com/games/jayraid">IndieDB</a> · <a href="https://www.moddb.com/games/jayraid">ModDB</a> · <a href="https://www.igdb.com/games/jayraid">IGDB</a> · <a href="https://gamejolt.com/games/jayraid/1132622">Game Jolt</a> · <a href="https://www.reddit.com/r/Jayraid/">Reddit</a></p>
 </footer>
 
 <script src="assets/config.js"></script>

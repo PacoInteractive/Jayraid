@@ -4,6 +4,8 @@
 window.JAYRAID = {
   testerApi: "https://jayraid-tester.jayraid-tester.workers.dev",
   preview: "play/",
+  // kontoApi: der Konto-Server (Spiel/tools/konto-worker) fuer account.html
+  kontoApi: "https://jayraid-konto.jayraid-tester.workers.dev",
   // turnstile: Site-Key von Cloudflare Turnstile (leer: ohne Pruefung). Nur zusammen mit dem
   // Geheimnis TURNSTILE im Worker setzen, sonst lehnt er jeden Klick ab. Dazu in index.html die
   // Content-Security-Policy um https://challenges.cloudflare.com erweitern (script-src und frame-src).

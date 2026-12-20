@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Sicherheitsregeln wie auf den anderen Seiten; dazu Bilder vom Konto-Server (Profilbilder). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://jayraid-konto.jayraid-tester.workers.dev http://127.0.0.1:8793; font-src 'self'; connect-src 'self' https://*.workers.dev http://127.0.0.1:8793; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jayraid Account</title>
+<meta name="description" content="Sign in to your Jayraid account with Discord: your player name, your friends and who is playing right now.">
+<link rel="canonical" href="https://pacointeractive.github.io/Jayraid/account.html">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111112">
+<link rel="icon" href="assets/symbol.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .acc { max-width: 640px; }
+  .acc .lead { color: #bbb; margin: 0 0 22px; }
+  .card { position: relative; display: flex; align-items: center; gap: 22px; padding: 22px 24px; margin: 0 0 26px;
+    background: #2a2a2d url("assets/hexbg.svg") 0 0 / 20.785px 12px; border: 1px solid #444; border-left: 4px solid #f08c1e; }
+  .hexpic { flex: none; width: 92px; height: 92px; padding: 5px; box-sizing: border-box; background: #f08c1e;
+    clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%); }
+  .hexpic img, .hexpic span { display: block; width: 100%; height: 100%; object-fit: cover; background: #333; color: #fff;
+    clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%); font: bold 34px/82px Arial, sans-serif; text-align: center; }
+  .hexpic.small { width: 44px; height: 44px; padding: 3px; }
+  .hexpic.small img, .hexpic.small span { font-size: 17px; line-height: 38px; }
+  .card .name { color: #fff; font-size: 26px; font-weight: bold; margin: 0; word-break: break-word; }
+  .card .meta { color: #aaa; font-size: 13px; margin: 4px 0 0; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: #777; vertical-align: 1px; }
+  .dot.on { background: #78c86e; } .dot.play { background: #f08c1e; }
+  .tag { position: absolute; top: 12px; right: 12px; padding: 2px 9px; font: bold 11px/18px Arial, sans-serif; letter-spacing: 1px;
+    background: #5865f2; color: #fff; }
+  .tag.badge { background: #f08c1e; color: #180e06; }
+  .acc h2 { margin-top: 28px; color: #f08c1e; font-size: 17px; letter-spacing: 1px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .acc input[type=text] { flex: 1 1 220px; min-width: 0; padding: 9px 11px; background: #161617; border: 1px solid #555; color: #eee; font: 15px Arial, sans-serif; }
+  .acc input[type=text]:focus { outline: none; border-color: #f08c1e; }
+  .btn { padding: 9px 16px; background: #2c2c30; border: 1px solid #555; color: #eee; font: bold 14px Arial, sans-serif; cursor: pointer; }
+  .btn:hover { background: #3e3e42; }
+  .btn.main { background: #f08c1e; border-color: #b45f0a; color: #180e06; }
+  .btn.main:hover { background: #ffa840; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .link { background: none; border: 0; padding: 0; color: #aaa; font: 13px Arial, sans-serif; cursor: pointer; }
+  .link:hover { color: #fff; text-decoration: underline; } .link.bad { color: #e65a46; }
+  .msg { min-height: 20px; margin: 10px 0 0; font-size: 14px; color: #e65a46; } .msg.good { color: #78c86e; }
+  .people { list-style: none; margin: 0; padding: 0; }
+  .people li { display: flex; align-items: center; gap: 14px; padding: 10px 12px; background: #262628; border: 1px solid #3a3a3d; margin-bottom: 6px; }
+  .people .who { flex: 1; min-width: 0; } .people .who b { color: #fff; word-break: break-word; } .people .who div { font-size: 13px; color: #aaa; }
+  .empty { color: #888; font-size: 14px; margin: 4px 0 0; }
+  .signin { padding: 28px; background: #2a2a2d; border: 1px solid #444; border-left: 4px solid #f08c1e; }
+  .signin .btn.main { font-size: 17px; padding: 13px 22px; }
+  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 34px; padding-top: 16px; border-top: 1px solid #444; }
+  .foot .links { display: flex; gap: 16px; }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Jayraid" width="120" height="44"></a>
+    <nav>
+      <a href="index.html"><span data-hex="14" data-shadow>Home</span></a>
+      <a href="index.html#game"><span data-hex="14" data-shadow>Game</span></a>
+      <a href="index.html#gallery"><span data-hex="14" data-shadow>Gallery</span></a>
+      <a href="play/"><span data-hex="14" data-shadow>Play</span></a>
+      <a href="changelog.html"><span data-hex="14" data-shadow>Changelog</span></a>
+      <a href="account.html"><span data-hex="14" data-shadow>Account</span></a>
+      <a href="https://discord.gg/SNkbBtUwEf" data-discord target="_blank" rel="noopener"><span data-hex="14" data-shadow>Community</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page acc">
+  <h1><span data-hex="34">Account</span></h1>
+
+  <noscript><p>This page needs JavaScript.</p></noscript>
+
+  <!-- Abgemeldet -->
+  <section id="out" hidden>
+    <p class="lead">Your Jayraid account keeps your player name, your key and your friends on every PC. It is the same account as in the launcher, and it is optional: Jayraid works without one.</p>
+    <div class="signin">
+      <p><button class="btn main" id="go" type="button">Sign in with Discord</button></p>
+      <p class="small">No password and no e-mail: Jayraid only gets your Discord name and picture. New here? Signing in creates your account. By signing in you agree to the <a href="privacy.html">privacy notice</a>.</p>
+      <p class="msg" id="out-msg"></p>
+    </div>
+  </section>
+
+  <!-- Angemeldet -->
+  <section id="in" hidden>
+    <div class="card">
+      <div class="hexpic" id="me-pic"></div>
+      <div>
+        <p class="name" id="me-name"></p>
+        <p class="meta"><span class="dot" id="me-dot"></span><span id="me-seen"></span></p>
+        <p class="meta" id="me-since"></p>
+      </div>
+      <span class="tag" id="me-tag">DISCORD</span>
+    </div>
+
+    <h2>PROFILE</h2>
+    <form class="row" id="name-form">
+      <input type="text" id="name" maxlength="20" autocomplete="off" aria-label="Player name">
+      <button class="btn" type="submit">Save name</button>
+      <button class="btn" type="button" id="seen"></button>
+    </form>
+    <p class="small">Your friends find you by this name. Online: whether your friends see when you are in the launcher or playing.</p>
+    <p class="msg" id="profile-msg"></p>
+
+    <h2>FRIENDS</h2>
+    <form class="row" id="add-form">
+      <input type="text" id="add" maxlength="20" autocomplete="off" placeholder="Player name" aria-label="Player name of your friend">
+      <button class="btn main" type="submit">Add friend</button>
+    </form>
+    <p class="msg" id="friends-msg"></p>
+    <div id="requests"></div>
+    <div id="friends"></div>
+    <div id="sent"></div>
+
+    <div class="foot">
+      <button class="btn" type="button" id="signout">Sign out</button>
+      <div class="links">
+        <button class="link" type="button" id="everywhere">Sign out everywhere</button>
+        <button class="link bad" type="button" id="delete">Delete account</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Paco Interactive · <a href="LICENSE">License</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:jayraid.net@gmail.com">Contact</a> · Only download the launcher from this page.</p>
+  <p>Jayraid on <a href="https://paco-interactive.itch.io/jayraid">itch.io</a> · <a href="https://www.indiedb.com/games/jayraid">IndieDB</a> · <a href="https://www.moddb.com/games/jayraid">ModDB</a> · <a href="https://www.igdb.com/games/jayraid">IGDB</a> · <a href="https://gamejolt.com/games/jayraid/1132622">Game Jolt</a> · <a href="https://www.reddit.com/r/Jayraid/">Reddit</a></p>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/hexfont.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/account.js"></script>
+</body>
+</html>

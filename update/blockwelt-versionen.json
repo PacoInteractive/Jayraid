@@ -1,6 +1,6 @@
 {
   "spiel": "Jayraid",
-  "erstellt": "2026-12-20T22:44:37.1060582+01:00",
+  "erstellt": "2026-12-20T23:08:09.1687784+01:00",
   "neueste": "2026-12-20-discord-status",
   "versionen": [
     {
@@ -9,7 +9,7 @@
       "datum": "19.12.2026",
       "neu": "Neue Klaenge: Geaendert: die Verrotteten stoehnen jetzt mit einer rauen, unruhigen Stimme durch ihren Messinghelm, statt blechern und gleichmaessig. Geaendert: Treffer, Hiebe, eigene Treffer, der Sturz beim Tod und das Aufheben klingen nach Stoff, Leder und Gewicht statt nach einem tiefen Brummton. Neu: Taucher atmen scharf ein, wenn sie ausholen, fauchen vor dem Ausfall und grunzen, wenn du sie triffst.",
       "paket": "2026-12-19-klaenge.jpak",
-      "paketSha256": "01f6615cc8a504c5948de17decd93cd75d311423c0485096f881b9d1ca4a765c",
+      "paketSha256": "d88a1afc91387e6540f282d049f4377b9743d53f332572f277088328b9ad6556",
       "groesse": 46670246,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -232,7 +232,7 @@
       "datum": "20.12.2026",
       "neu": "Feature Friday, Pumpkin Sunday: Nur am Sonntag, 20. Dezember: jeder traegt einen geschnitzten Kuerbis mit einer Weihnachtsmuetze, aus der es schneit, und alle fuenf Minuten wachsen kleine Tannen um dich herum. Neu gegenueber Beta 1.25.0 sind die Muetze und der Schnee.",
       "paket": "2026-12-20-weihnachtsmuetze.jpak",
-      "paketSha256": "219f05bb552c97bce501fac8ba84e0519e3e4a92bffac42bd73e101306ad5bcd",
+      "paketSha256": "58a14406bd9c5962e3c04fa579223b272931bfdad3c16007b6842083b04a1d9e",
       "groesse": 46677636,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -455,7 +455,7 @@
       "datum": "20.12.2026",
       "neu": "Feature Friday, Pumpkin Sunday: Neu: der Befehl NVB FF schaltet den Feature Friday in der Welt ab, in der du gerade bist, auch nach dem Neuladen. Deine anderen Welten behalten ihn.",
       "paket": "2026-12-20-ohne-feature-friday.jpak",
-      "paketSha256": "f9b8e8fcb2fefe8cd38c6f0d5f0a58cebf4b87345b477c1d29d7a6bbf7488175",
+      "paketSha256": "5b4d2a064f51ada8a58015605bb151adba1f1ab870eeccc2322356975197be17",
       "groesse": 46684503,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -678,7 +678,7 @@
       "datum": "20.12.2026",
       "neu": "Status in Discord: Neu: laeuft Discord auf deinem PC, sehen deine Freunde dort, dass du Jayraid spielst, in welchem Modus und was gerade los ist, zum Beispiel ein Blutmond oder tief in den Hoehlen. Abschalten kannst du es in den Optionen unter Spiel.",
       "paket": "2026-12-20-discord-status.jpak",
-      "paketSha256": "f0d9bcfbf87bbe0f81c3d9ded6153bb6a0ab4a41ae5f4bf6b81346c01c19d7e4",
+      "paketSha256": "b36beda069d2f47d096138ee8804458cebb6ef2cb79d0792e5123ffb6454b31e",
       "groesse": 46699083,
       "dateien": {
         "Blockwelt2.deps.json": "69d2e7f327a15c150bff578e835a0cea1b867748f4e27e9637288433840b65f7",
@@ -897,10 +897,10 @@
     }
   ],
   "launcher": {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "paket": "Jayraid-Launcher.zip",
-    "paketSha256": "f0c6ebd6694c00cb2efe2854241b9815f7a1b10ff74b531efde265a91a9cf36d",
-    "groesse": 61022815
+    "paketSha256": "f5f9801114f22f5640693831b2c384c6a4c22d03a016c046933cfe5522acdf6b",
+    "groesse": 61037003
   },
   "medien": [
     {
