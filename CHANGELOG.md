@@ -2,6 +2,14 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.29.0 · 20.12.2026 · Discord status
+
+New: if Discord runs on your PC, your friends there see that you play Jayraid, in which mode and what is going on, like a blood moon raid or being deep in the caves. You can turn it off in the options under Game.
+
+## Beta 1.28.0 · 20.12.2026 · Feature Friday, Pumpkin Sunday
+
+New: the command NVB FF turns the Feature Friday off in the world you are in, also after loading it again. Your other worlds keep it.
+
 ## Beta 1.27.0 · 20.12.2026 · Feature Friday, Pumpkin Sunday
 
 Only on Sunday, 20 December: everyone wears a carved pumpkin with a Christmas hat on top, snow falls from the hat, and little fir trees grow around you every five minutes. New since Beta 1.25.0 are the hat and the snow.
