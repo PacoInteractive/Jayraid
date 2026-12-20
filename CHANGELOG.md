@@ -2,6 +2,10 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.27.0 · 20.12.2026 · Feature Friday, Pumpkin Sunday
+
+Only on Sunday, 20 December: everyone wears a carved pumpkin with a Christmas hat on top, snow falls from the hat, and little fir trees grow around you every five minutes. New since Beta 1.25.0 are the hat and the snow.
+
 ## Beta 1.26.0 · 19.12.2026 · New sounds
 
 Changed: the rotten now groan with a rough, uneven voice through their brass helmets instead of a tinny, steady drone. Changed: hits, swings, getting hit, falling at death and picking things up now sound like cloth, leather and weight instead of a deep hum. New: divers draw a sharp breath when they wind up, snarl before they lunge and grunt when you hit them.
