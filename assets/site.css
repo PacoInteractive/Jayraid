@@ -130,3 +130,14 @@ h2 [data-hex] { color: #fff; }
   .gallery a:nth-child(1), .gallery a:nth-child(7), .gallery a:nth-child(12), .gallery a:nth-child(16) { grid-row: auto; }
   .lightbox .lb-prev, .lightbox .lb-next { top: auto; bottom: 16px; transform: none; }
 }
+
+/* Themenseiten (hexagons.html, blood-moon.html) und Presskit (press.html) */
+.topic h3 { margin: 32px 0 8px; }
+.topic-pic { display: block; margin: 18px 0; }
+.topic-pic img { display: block; width: 100%; border: 1px solid #111; }
+.topic-next { margin-top: 32px; padding-top: 16px; border-top: 1px solid #333; }
+.topic-buy { display: inline-block; width: auto; padding: 12px 24px; }
+.topic-logo { padding: 20px; background: #1a1a1a; border: 1px solid #333; }
+.topic-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.topic-shots img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #111; }
+@media (max-width: 800px) { .topic-shots { grid-template-columns: 1fr 1fr; } }

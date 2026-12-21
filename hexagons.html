@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.workers.dev https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A voxel world made of hexagons | Jayraid</title>
+<meta name="description" content="How the hexagon world of Jayraid works: blocks with six neighbours, hexagon pixels, and what it changes when you build.">
+<link rel="canonical" href="https://pacointeractive.github.io/Jayraid/hexagons.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jayraid">
+<meta property="og:url" content="https://pacointeractive.github.io/Jayraid/hexagons.html">
+<meta property="og:title" content="A voxel world made of hexagons | Jayraid">
+<meta property="og:description" content="How the hexagon world of Jayraid works: blocks with six neighbours, hexagon pixels, and what it changes when you build.">
+<meta property="og:image" content="https://pacointeractive.github.io/Jayraid/images/topics/hexagon-beach.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="A sandy shore seen from above, its edge following the hexagon grid">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111112">
+<link rel="icon" href="assets/symbol.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Jayraid" width="120" height="44"></a>
+    <nav>
+      <a href="index.html"><span data-hex="14" data-shadow>Home</span></a>
+      <a href="index.html#game"><span data-hex="14" data-shadow>Game</span></a>
+      <a href="index.html#gallery"><span data-hex="14" data-shadow>Gallery</span></a>
+      <a href="play/"><span data-hex="14" data-shadow>Play</span></a>
+      <a href="changelog.html"><span data-hex="14" data-shadow>Changelog</span></a>
+      <a href="account.html"><span data-hex="14" data-shadow>Account</span></a>
+      <a href="https://discord.gg/SNkbBtUwEf" data-discord target="_blank" rel="noopener"><span data-hex="14" data-shadow>Community</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page topic">
+
+<section>
+  <h1><span data-hex="28">A world made of hexagons</span></h1>
+  <p>In Jayraid every block is a six sided column. Look down at a beach and you see honeycomb. The sun is a hexagon too, and when it snows, so are the flakes.</p>
+  <a class="topic-pic" href="images/topics/hexagon-beach.jpg"><img src="images/topics/hexagon-beach.jpg" alt="A sandy shore seen from above, its edge following the hexagon grid" loading="lazy"></a>
+
+  <h3><span data-hex="15">Six neighbours</span></h3>
+  <p>Next to every block there are six others, all at the same distance. There are no corners where two blocks only just touch, so a path can bend a little at a time and a coast doesn't turn into long straight steps.</p>
+
+  <h3><span data-hex="15">What that means for building</span></h3>
+  <p>A ring around one block takes six blocks, the ring around that takes twelve. Round towers are easy because of that. Long walls are the odd part: from the outside they always zigzag a bit. You get used to it, and after a while you start using the little corners.</p>
+  <a class="topic-pic" href="images/topics/hexagon-steps.jpg"><img src="images/topics/hexagon-steps.jpg" alt="Grass blocks up close, with hexagon pixels on their tops and sides" loading="lazy"></a>
+
+  <h3><span data-hex="15">The pixels are hexagons as well</span></h3>
+  <p>If you walk up close, you see that the textures are drawn with hexagon pixels, 16 by 16 on each side of a block. Grass and leaves use them too. The holes in a tree crown are simply pixels that were left out. Even the headlines on this page are written that way.</p>
+  <a class="topic-pic" href="images/gallery/16-snowfall.jpg"><img src="images/gallery/16-snowfall.jpg" alt="Hexagon snowflakes falling between frosted trees" loading="lazy"></a>
+
+  <h3><span data-hex="15">If you're curious how the grid works</span></h3>
+  <p>The world is stored in ordinary square chunks of 16 by 16 columns. A column only turns into a hexagon when the game works out where it stands: every second row is moved over by half a block. So the six neighbours of a block depend on whether its row is an odd or an even one.</p>
+  <p>Finding the block under your feet is a bit harder, because the borders between hexagons don't run along the axes. The game changes the position into three numbers that always add up to zero, rounds all three and then corrects the one that was off the most.</p>
+  <p>The blocks are also drawn a little flatter than you'd think, about 0.58 times as high as they are wide. That's exactly the length of one edge, so every side of a block comes out square.</p>
+
+  <p class="topic-next">The easiest way to see it is to walk around in it: <a href="play/">play the small browser version</a> or <a href="index.html">get a place in the beta</a>. If you'd rather look at pictures, there's a <a href="index.html#gallery">gallery</a>.</p>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Paco Interactive · <a href="LICENSE">License</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:jayraid.net@gmail.com">Contact</a> · Only download the launcher from the <a href="index.html">start page</a>.</p>
+  <p>More: <a href="hexagons.html">Hexagons</a> · <a href="blood-moon.html">Blood moon</a> · <a href="press.html">Press kit</a></p>
+  <p>Jayraid on <a href="https://paco-interactive.itch.io/jayraid">itch.io</a> · <a href="https://www.indiedb.com/games/jayraid">IndieDB</a> · <a href="https://www.moddb.com/games/jayraid">ModDB</a> · <a href="https://www.igdb.com/games/jayraid">IGDB</a> · <a href="https://gamejolt.com/games/jayraid/1132622">Game Jolt</a> · <a href="https://www.reddit.com/r/Jayraid/">Reddit</a> · <a href="https://pin.it/DHbZYgkyx">Pinterest</a></p>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/hexfont.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
