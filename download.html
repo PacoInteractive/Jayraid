@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.workers.dev https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Jayraid | Free beta for Windows and Mac</title>
+<meta name="description" content="How to get Jayraid: claim one of the 50 free beta places for Windows 10, Windows 11 or a Mac with Apple silicon, or play the small version in your browser.">
+<link rel="canonical" href="https://pacointeractive.github.io/Jayraid/download.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jayraid">
+<meta property="og:url" content="https://pacointeractive.github.io/Jayraid/download.html">
+<meta property="og:title" content="Download Jayraid | Free beta for Windows and Mac">
+<meta property="og:description" content="How to get Jayraid: claim one of the 50 free beta places for Windows 10, Windows 11 or a Mac with Apple silicon, or play the small version in your browser.">
+<meta property="og:image" content="https://pacointeractive.github.io/Jayraid/images/gallery/01-sunset-coast.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="The sun setting over the sea behind a forested coast">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111112">
+<link rel="icon" href="assets/symbol.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Jayraid" width="120" height="44"></a>
+    <nav>
+      <a href="index.html"><span data-hex="14" data-shadow>Home</span></a>
+      <a href="world.html"><span data-hex="14" data-shadow>World</span></a>
+      <a href="creatures.html"><span data-hex="14" data-shadow>Creatures</span></a>
+      <a href="play/"><span data-hex="14" data-shadow>Play</span></a>
+      <a href="download.html"><span data-hex="14" data-shadow>Download</span></a>
+      <a href="news.html"><span data-hex="14" data-shadow>News</span></a>
+      <a href="account.html"><span data-hex="14" data-shadow>Account</span></a>
+      <a href="https://discord.gg/SNkbBtUwEf" data-discord target="_blank" rel="noopener"><span data-hex="14" data-shadow>Community</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<div class="hero" id="play">
+  <div class="hero-left">
+    <h1><span data-hex="28">Download</span></h1>
+    <p>Jayraid is in a closed beta with 50 places. They're free. Click the button and you get your own code and the launcher, no sign up needed. <span class="hl" id="tester-count">50 tester places</span></p>
+    <a href="images/gallery/01-sunset-coast.jpg"><img class="shot" src="images/gallery/01-sunset-coast.jpg" alt="The sun setting over the sea behind a forested coast" width="1600" height="900"></a>
+  </div>
+
+  <!-- Die geschlossene Beta: 50 Tester-Plaetze (Cloudflare Worker, siehe config.js). -->
+  <div class="hero-right" id="tester">
+    <img class="mark" src="assets/symbol.png" alt="" width="150" height="150">
+    <p><button class="buy" id="claim" type="button"><span data-hex="28" data-shadow>Claim a place!</span></button></p>
+    <p id="tester-text">Closed beta, 50 free places.</p>
+    <p><b>Play Jayraid</b> <span id="version">Beta 1.29.0</span><br><span id="tester-os">Windows 10/11 | <a href="mac/">Mac</a> | <a href="play/">In browser</a></span></p>
+    <p class="small" id="preview" hidden>All places gone? Try <a id="preview-link" href="#" rel="noopener">the browser preview</a>.</p>
+    <div class="done" id="tester-done" hidden>
+      <p>You are tester <b id="done-nr">#1</b>. Your code:</p>
+      <p class="code" id="done-code">JAYR-XXXX-XXXX-XXXX</p>
+      <p><a id="done-file" href="#" download="Jayraid-Tester-Code.txt">Save code file</a> | <a id="done-launcher" href="update/Jayraid-Launcher.zip" download>Download launcher</a></p>
+      <p class="small">Unpack, start, enter your code.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page topic" id="install">
+  <h3><span data-hex="15">Windows</span></h3>
+  <ol>
+    <li>Unpack the zip into its own folder.</li>
+    <li>Start the launcher and enter your code.</li>
+    <li>Windows doesn't know Jayraid yet and may warn you. Click <b>More info</b>, then <b>Run anyway</b>.</li>
+    <li>Click INSTALL, then PLAY.</li>
+  </ol>
+  <p>You need Windows 10 or 11. When there's a new version, the launcher shows it and you update with one click. Your worlds stay.</p>
+
+  <h3><span data-hex="15">Mac</span></h3>
+  <p>The Mac version is still early. It needs Apple silicon (M1 or newer) and macOS 14 or newer. Claim a place here first, then get the launcher from the <a href="mac/">Mac page</a>. It also explains the first start, because macOS is a bit strict.</p>
+
+  <h3><span data-hex="15">Browser</span></h3>
+  <p>If you only want a quick look, <a href="play/">play it in the browser</a>. It's one island instead of a whole world and it runs slower than the real thing, but you don't have to install anything. You need a keyboard and a mouse.</p>
+
+  <h3><span data-hex="15">Controls</span></h3>
+  <table>
+    <tr><td>W A S D, Shift, Space</td><td>Walk, sprint, jump</td></tr>
+    <tr><td>Left / right mouse</td><td>Mine, strike / place, sabre thrust, throw</td></tr>
+    <tr><td>Both mouse buttons</td><td>Block a hit</td></tr>
+    <tr><td>1 to 0, mouse wheel</td><td>Hotbar slot</td></tr>
+    <tr><td>I</td><td>Inventory</td></tr>
+    <tr><td>Q + right mouse</td><td>Throw the block in your hand</td></tr>
+    <tr><td>T, R, C</td><td>Torch, golden wand, green cave wand</td></tr>
+    <tr><td>E</td><td>Trade, open a chest, hand your companion a sabre</td></tr>
+    <tr><td>Esc, F11</td><td>Pause, full screen</td></tr>
+  </table>
+
+  <h3><span data-hex="15">If something breaks</span></h3>
+  <p>Tell me on <a href="https://discord.gg/SNkbBtUwEf" data-discord target="_blank" rel="noopener">Discord</a> or write to <a href="mailto:jayraid.net@gmail.com">jayraid.net@gmail.com</a>. After a crash the game tells you where it saved the report, please send that along.</p>
+  <p class="small">Only download the launcher from this site.</p>
+</div>
+
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Paco Interactive · <a href="LICENSE">License</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:jayraid.net@gmail.com">Contact</a> · Only download the launcher from the <a href="download.html">download page</a>.</p>
+  <p>More: <a href="world.html">World</a> · <a href="creatures.html">Creatures</a> · <a href="hexagons.html">Hexagons</a> · <a href="blood-moon.html">Blood moon</a> · <a href="gallery.html">Gallery</a> · <a href="changelog.html">Changelog</a> · <a href="press.html">Press kit</a></p>
+  <p>Jayraid on <a href="https://paco-interactive.itch.io/jayraid">itch.io</a> · <a href="https://www.indiedb.com/games/jayraid">IndieDB</a> · <a href="https://www.moddb.com/games/jayraid">ModDB</a> · <a href="https://www.igdb.com/games/jayraid">IGDB</a> · <a href="https://gamejolt.com/games/jayraid/1132622">Game Jolt</a> · <a href="https://www.reddit.com/r/Jayraid/">Reddit</a> · <a href="https://pin.it/DHbZYgkyx">Pinterest</a> · <a href="https://x.com/terbix45">X</a> · <a href="https://bsky.app/profile/neonvioll.bsky.social">Bluesky</a></p>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/hexfont.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -141,3 +141,18 @@ h2 [data-hex] { color: #fff; }
 .topic-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .topic-shots img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #111; }
 @media (max-width: 800px) { .topic-shots { grid-template-columns: 1fr 1fr; } }
+
+/* Wegweiser und Bilderstreifen auf der Startseite */
+.ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.way { display: block; padding-bottom: 12px; background: #1a1a1a; border: 1px solid #111; color: #fff; }
+.way:hover { border-color: #f08c1e; text-decoration: none; }
+.way:hover [data-hex] { color: #ffa63c; }
+.way:focus-visible { outline: 2px solid #ffa63c; outline-offset: 2px; }
+.way img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid #111; }
+.way [data-hex] { display: block; margin: 12px 12px 4px; }
+.way small { display: block; margin: 0 12px; color: #aaa; font-size: 13px; }
+.strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.strip img { display: block; width: 100%; border: 1px solid #111; box-sizing: border-box; }
+#install { margin-top: 24px; padding-top: 0; }
+@media (max-width: 800px) { .ways, .strip { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 460px) { .ways { grid-template-columns: 1fr; } }

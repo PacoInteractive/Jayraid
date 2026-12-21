@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jayraid | Hexagon Voxel Sandbox Game by Paco Interactive</title>
-<meta name="description" content="Jayraid is an indie sandbox game where the whole world is built from hexagons. Explore coasts, caves and trader ships, build anywhere, survive blood moon raids. Free beta for Windows and Mac, or play in your browser.">
+<meta name="description" content="Jayraid is an indie sandbox game built from hexagons. Dig, build, visit a trader ship or wait for the blood moon. Free beta for Windows and Mac.">
 <link rel="canonical" href="https://pacointeractive.github.io/Jayraid/">
 <!-- Vorschau, wenn jemand den Link auf Discord, WhatsApp, Reddit usw. teilt. Bild-Adressen muessen dort vollstaendig sein. -->
 <meta property="og:type" content="website">
@@ -72,10 +72,11 @@
     <a class="logo" href="index.html"><img src="assets/logo.svg" alt="Jayraid" width="120" height="44"></a>
     <nav>
       <a href="index.html"><span data-hex="14" data-shadow>Home</span></a>
-      <a href="index.html#game"><span data-hex="14" data-shadow>Game</span></a>
-      <a href="index.html#gallery"><span data-hex="14" data-shadow>Gallery</span></a>
+      <a href="world.html"><span data-hex="14" data-shadow>World</span></a>
+      <a href="creatures.html"><span data-hex="14" data-shadow>Creatures</span></a>
       <a href="play/"><span data-hex="14" data-shadow>Play</span></a>
-      <a href="changelog.html"><span data-hex="14" data-shadow>Changelog</span></a>
+      <a href="download.html"><span data-hex="14" data-shadow>Download</span></a>
+      <a href="news.html"><span data-hex="14" data-shadow>News</span></a>
       <a href="account.html"><span data-hex="14" data-shadow>Account</span></a>
       <a href="https://discord.gg/SNkbBtUwEf" data-discord target="_blank" rel="noopener"><span data-hex="14" data-shadow>Community</span></a>
     </nav>
@@ -88,7 +89,7 @@
   <div class="hero-left">
     <img class="shot" src="images/start.jpg" alt="A giant fallen sabre glowing red in a burning crater under a lightning sky" width="2000" height="1125">
     <h1 class="title"><span data-hex="22" data-shadow>Jayraid, a sandbox built from hexagons</span></h1>
-    <p>Jayraid is a voxel game made of <a href="hexagons.html">hexagons</a>. Build whatever you like and go wherever you want: diver camps, trader ships, green fires deep in the caves, a golem in a castle ruin. Nobody tells you where to go. Some nights the <a href="blood-moon.html">moon turns red</a> and the divers raid your base. <span class="hl" id="tester-count">50 tester places</span> <a href="changelog.html">Every change here</a>.</p>
+    <p>Jayraid is a voxel game where every block is a hexagon. You can build, dig, get on a ship or go looking for trouble in the caves. There's no story to follow and nobody tells you what to do next. <span class="hl" id="tester-count">50 tester places</span></p>
   </div>
 
   <!-- Die geschlossene Beta: 50 Tester-Plaetze (Cloudflare Worker, siehe config.js). -->
@@ -107,6 +108,18 @@
   </div>
 </div>
 
+<section id="game">
+  <h2><span data-hex="18">Have a look around</span></h2>
+  <div class="ways">
+    <a class="way" href="world.html"><img src="images/gallery/03-autumn-mountain-s.jpg" alt="Golden, orange and red trees below a rocky mountain" width="640" height="360" loading="lazy"><span data-hex="15" data-shadow>The world</span><small>Forests, frost, rivers and what is under them.</small></a>
+    <a class="way" href="creatures.html"><img src="images/topics/diver-beach-s.jpg" alt="A diver with a sabre on a beach" width="640" height="360" loading="lazy"><span data-hex="15" data-shadow>Creatures</span><small>Divers, traders, and a bell with legs.</small></a>
+    <a class="way" href="blood-moon.html"><img src="images/topics/blood-moon-beams-s.jpg" alt="Red beams shooting into the night sky" width="640" height="360" loading="lazy"><span data-hex="15" data-shadow>Blood moon</span><small>The night the divers come to your base.</small></a>
+    <a class="way" href="hexagons.html"><img src="images/topics/hexagon-beach-s.jpg" alt="A sandy shore seen from above, its edge following the hexagon grid" width="640" height="360" loading="lazy"><span data-hex="15" data-shadow>Hexagons</span><small>What changes when a block has six neighbours.</small></a>
+    <a class="way" href="play/"><img src="images/gallery/20-beach-rays-s.jpg" alt="Sun rays over a quiet beach at the edge of a forest" width="640" height="360" loading="lazy"><span data-hex="15" data-shadow>Play in browser</span><small>One island, nothing to install.</small></a>
+    <a class="way" href="download.html"><img src="images/gallery/01-sunset-coast-s.jpg" alt="The sun setting over the sea behind a forested coast" width="640" height="360" loading="lazy"><span data-hex="15" data-shadow>Download</span><small>The full game for Windows and Mac.</small></a>
+  </div>
+</section>
+
 <div class="cols">
   <section id="discord">
     <h2><img src="assets/symbol.png" alt="" width="30" height="30"><span data-hex="18">Join the Discord</span></h2>
@@ -117,87 +130,39 @@
   <!-- site.js fuellt die neueste Version und die Liste aus update/blockwelt-versionen.json. -->
   <section id="news">
     <h2><span data-hex="18">News</span></h2>
-    <p class="entry"><a href="changelog.html"><span id="news-name" data-hex="13">Beta 1.29.0</span></a><br><span class="small" id="news-date">20.12.2026, Discord status</span></p>
+    <p class="entry"><a href="news.html"><span id="news-name" data-hex="13">Beta 1.29.0</span></a><br><span class="small" id="news-date">20.12.2026, Discord status</span></p>
     <p id="news-text">The launcher and every new world now open with a floating island cut from the real world. Its columns rise out of the dark, then grass and trees grow and the sea fills up.</p>
     <ul class="versions" id="versions"></ul>
+    <p><a href="news.html">All news</a></p>
   </section>
 
-  <section id="install">
-    <h2><span data-hex="18">How to install</span></h2>
-    <ol>
-      <li>Claim a place. You get your code and the launcher.</li>
-      <li>Unpack the zip into its own folder.</li>
-      <li>Start the launcher, enter your code. If Windows warns you: <b>More info</b>, <b>Run anyway</b>.</li>
-      <li>INSTALL, then PLAY. Updates take one click.</li>
-    </ol>
+  <section id="about">
+    <h2><span data-hex="18">Who makes this</span></h2>
+    <p>I'm Tixx from Switzerland. Jayraid runs on my own engine and a lot changes from week to week. If you find a bug or have an idea, tell me. Some of what's in the <a href="changelog.html">changelog</a> started that way.</p>
   </section>
 </div>
 
-<section id="game">
-  <h2><span data-hex="18">Screenshots</span></h2>
-  <div class="shots">
-    <a href="images/shot-1.jpg"><img src="images/shot-1.jpg" alt="The coast seen from above, with turquoise shallows and a sandy beach" loading="lazy"></a>
-    <a href="images/shot-2.jpg"><img src="images/shot-2.jpg" alt="An autumn forest in a valley between hexagon cliffs" loading="lazy"></a>
-    <a href="images/shot-3.jpg"><img src="images/shot-3.jpg" alt="A hexagon sun setting behind a mountain ridge" loading="lazy"></a>
-    <a href="images/shot-4.jpg"><img src="images/shot-4.jpg" alt="The fallen sabre glowing red under the milky way" loading="lazy"></a>
-    <a href="images/shot-5.jpg"><img src="images/shot-5.jpg" alt="A forest at night under the stars and a hexagon moon" loading="lazy"></a>
-  </div>
-</section>
-
-
 <section id="gallery">
-  <h2><span data-hex="18">Gallery</span></h2>
-  <p class="small">Twenty moments from Jayraid, all taken in the game. Click a picture to see it large, use the arrow keys to look through them.</p>
-  <div class="gallery">
-    <a href="images/gallery/01-sunset-coast.jpg"><img src="images/gallery/01-sunset-coast-s.jpg" alt="The sun setting over the sea behind a forested coast" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/02-green-coast.jpg"><img src="images/gallery/02-green-coast-s.jpg" alt="A green island coast with sandy bays seen from a hill" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/03-autumn-mountain.jpg"><img src="images/gallery/03-autumn-mountain-s.jpg" alt="Golden, orange and red trees below a rocky mountain" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/04-frost-dusk.jpg"><img src="images/gallery/04-frost-dusk-s.jpg" alt="White frosted trees and tufts under a pink evening sky" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/05-frost-ship.jpg"><img src="images/gallery/05-frost-ship-s.jpg" alt="A frosted slope by the sea with a trader ship in the bay" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/06-frost-stars.jpg"><img src="images/gallery/06-frost-stars-s.jpg" alt="Frosted trees under the milky way, a ship anchored in the dark sea" width="640" height="360" loading="lazy"></a>
+  <h2><span data-hex="18">Screenshots</span></h2>
+  <div class="strip">
     <a href="images/gallery/07-golden-grass.jpg"><img src="images/gallery/07-golden-grass-s.jpg" alt="Tall golden grass glowing in the evening light" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/08-beach-shells.jpg"><img src="images/gallery/08-beach-shells-s.jpg" alt="Shells on a beach while the sun sets over turquoise water" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/09-red-river.jpg"><img src="images/gallery/09-red-river-s.jpg" alt="Red autumn crowns over a small river" width="640" height="360" loading="lazy"></a>
     <a href="images/gallery/10-watchtower.jpg"><img src="images/gallery/10-watchtower-s.jpg" alt="A diver watchtower on green terraces above the sea at dusk" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/11-tower-dusk.jpg"><img src="images/gallery/11-tower-dusk-s.jpg" alt="A lonely tower on a peak against the first stars" width="640" height="360" loading="lazy"></a>
     <a href="images/gallery/12-night-sea.jpg"><img src="images/gallery/12-night-sea-s.jpg" alt="The milky way above a calm night sea and a dark meadow" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/13-bell-creature.jpg"><img src="images/gallery/13-bell-creature-s.jpg" alt="The golden bell creature on the deck of a trader ship" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/14-cave-fire.jpg"><img src="images/gallery/14-cave-fire-s.jpg" alt="A green fire burning in a deep cave" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/15-autumn-path.jpg"><img src="images/gallery/15-autumn-path-s.jpg" alt="A forest path covered in fallen autumn leaves" width="640" height="360" loading="lazy"></a>
     <a href="images/gallery/16-snowfall.jpg"><img src="images/gallery/16-snowfall-s.jpg" alt="Hexagon snowflakes falling between frosted trees" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/17-frost-coast.jpg"><img src="images/gallery/17-frost-coast-s.jpg" alt="A frosted forest reaching down to the blue sea" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/18-tall-grass-sun.jpg"><img src="images/gallery/18-tall-grass-sun-s.jpg" alt="Tall grass and pines on a hillside with the sun behind them" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/19-snow-peak.jpg"><img src="images/gallery/19-snow-peak-s.jpg" alt="A snowy mountain peak rising above the forest" width="640" height="360" loading="lazy"></a>
-    <a href="images/gallery/20-beach-rays.jpg"><img src="images/gallery/20-beach-rays-s.jpg" alt="Sun rays over a quiet beach at the edge of a forest" width="640" height="360" loading="lazy"></a>
   </div>
-</section>
-
-<section id="controls">
-  <h2><span data-hex="18">Controls</span></h2>
-  <table>
-    <tr><td>W A S D, Shift, Space</td><td>Walk, sprint, jump</td></tr>
-    <tr><td>Left / right mouse</td><td>Mine, strike / place, sabre thrust, throw</td></tr>
-    <tr><td>Both mouse buttons</td><td>Block a hit</td></tr>
-    <tr><td>1 to 0, mouse wheel</td><td>Hotbar slot</td></tr>
-    <tr><td>I</td><td>Inventory</td></tr>
-    <tr><td>Q + right mouse</td><td>Throw the block in your hand</td></tr>
-    <tr><td>T, R, C</td><td>Torch, golden wand, green cave wand</td></tr>
-    <tr><td>E</td><td>Trade, open a chest, hand your companion a sabre</td></tr>
-    <tr><td>Esc, F11</td><td>Pause, full screen</td></tr>
-  </table>
+  <p><a href="gallery.html">All pictures</a></p>
 </section>
 
 </main>
 
 <footer class="wrap">
   <p>© 2026 Paco Interactive · <a href="LICENSE">License</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:jayraid.net@gmail.com">Contact</a> · Only download the launcher from this page.</p>
-  <p>More: <a href="hexagons.html">Hexagons</a> · <a href="blood-moon.html">Blood moon</a> · <a href="press.html">Press kit</a></p>
+  <p>More: <a href="world.html">World</a> · <a href="creatures.html">Creatures</a> · <a href="hexagons.html">Hexagons</a> · <a href="blood-moon.html">Blood moon</a> · <a href="gallery.html">Gallery</a> · <a href="changelog.html">Changelog</a> · <a href="press.html">Press kit</a></p>
   <p>Jayraid on <a href="https://paco-interactive.itch.io/jayraid">itch.io</a> · <a href="https://www.indiedb.com/games/jayraid">IndieDB</a> · <a href="https://www.moddb.com/games/jayraid">ModDB</a> · <a href="https://www.igdb.com/games/jayraid">IGDB</a> · <a href="https://gamejolt.com/games/jayraid/1132622">Game Jolt</a> · <a href="https://www.reddit.com/r/Jayraid/">Reddit</a> · <a href="https://pin.it/DHbZYgkyx">Pinterest</a> · <a href="https://x.com/terbix45">X</a> · <a href="https://bsky.app/profile/neonvioll.bsky.social">Bluesky</a></p>
 </footer>
 
 <script src="assets/config.js"></script>
 <script src="assets/hexfont.js"></script>
 <script src="assets/site.js"></script>
-<script src="assets/gallery.js"></script>
 </body>
 </html>
