@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Liste der Seiten fuer Google. In der Google Search Console unter "Sitemaps" diese Adresse eintragen:
-     https://pacointeractive.github.io/Jayraid/sitemap.xml -->
+     https://jayraid.com/sitemap.xml -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pacointeractive.github.io/Jayraid/</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/play/</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/mac/</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/world.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/creatures.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/download.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/news.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/gallery.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/hexagons.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/blood-moon.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/press.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/changelog.html</loc></url>
-  <url><loc>https://pacointeractive.github.io/Jayraid/privacy.html</loc></url>
+  <url><loc>https://jayraid.com/</loc></url>
+  <url><loc>https://jayraid.com/play/</loc></url>
+  <url><loc>https://jayraid.com/mac/</loc></url>
+  <url><loc>https://jayraid.com/world.html</loc></url>
+  <url><loc>https://jayraid.com/creatures.html</loc></url>
+  <url><loc>https://jayraid.com/download.html</loc></url>
+  <url><loc>https://jayraid.com/news.html</loc></url>
+  <url><loc>https://jayraid.com/gallery.html</loc></url>
+  <url><loc>https://jayraid.com/hexagons.html</loc></url>
+  <url><loc>https://jayraid.com/blood-moon.html</loc></url>
+  <url><loc>https://jayraid.com/press.html</loc></url>
+  <url><loc>https://jayraid.com/changelog.html</loc></url>
+  <url><loc>https://jayraid.com/privacy.html</loc></url>
 </urlset>
