@@ -49,8 +49,12 @@
     var text = el.textContent.trim();
     el.textContent = "";
     el.appendChild(hexText(text, parseFloat(el.getAttribute("data-hex")) || 16, el.hasAttribute("data-shadow")));
-    el.setAttribute("role", "img");
-    el.setAttribute("aria-label", text);
+    // Das SVG ist nur Zeichnung. Der Text bleibt daneben im Dokument, fuer Vorleseprogramme, Suche und Suchmaschinen.
+    // Die Masse stehen hier und nicht in site.css: mit einem alten Stylesheet aus dem Browser-Cache waere er sonst sichtbar.
+    var words = document.createElement("span");
+    words.textContent = text;
+    words.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap";
+    el.appendChild(words);
   }
   document.querySelectorAll("[data-hex]").forEach(hex);
   window.jayraidHex = hex;

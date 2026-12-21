@@ -12,15 +12,25 @@
   html, body { margin: 0; height: 100%; background: var(--suit); overflow: hidden; }
   #spiel { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; }
   /* Der Startbildschirm des Launchers (Splash.cs): Wabe, Schriftzug, Leiste aus Sechsecken. */
-  #splash { position: fixed; inset: 0; display: grid; place-items: center; background: var(--suit); transition: opacity .7s ease; z-index: 2; }
+  #splash { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; background: var(--suit); transition: opacity .7s ease; z-index: 2; }
   #splash.weg { opacity: 0; pointer-events: none; }
   #splash canvas { width: min(560px, 92vw); height: auto; aspect-ratio: 560 / 340; }
+  /* Der Text zur Seite: unter dem Startbild, waehrend das Spiel laedt; danach liegt er hinter der Leinwand. */
+  #text { max-width: min(560px, 92vw); margin: 22px 0 0; color: var(--dim); font: 14px/1.5 system-ui, sans-serif; text-align: center; }
+  #text h1 { margin: 0 0 6px; color: var(--ink); font-size: 16px; font-weight: 600; }
+  #text p { margin: 0; }
   #hinweis { position: fixed; left: 0; right: 0; bottom: 18px; text-align: center; color: var(--dim); font: 13px system-ui, sans-serif; z-index: 3; }
 </style>
 </head>
 <body>
 <canvas id="spiel" tabindex="0"></canvas>
-<div id="splash"><canvas id="logo" width="1120" height="680"></canvas></div>
+<div id="splash">
+  <canvas id="logo" width="1120" height="680" aria-hidden="true"></canvas>
+  <main id="text">
+    <h1>Jayraid, a hexagon voxel sandbox game in your browser</h1>
+    <p>This is one island from the game, and every block on it is a hexagon. You can dig, build and have a look around. It runs right here, you only need a keyboard and a mouse.</p>
+  </main>
+</div>
 <div id="hinweis"></div>
 <script src="hexfont.js"></script>
 <script>
@@ -95,7 +105,7 @@
     await boot((done, total) => splashReport(.85 * done / Math.max(1, total)));
     splashReport(1, de ? 'Bereit.' : 'Ready.');
     start();
-    setTimeout(() => { splash.classList.add('weg'); setTimeout(() => { window.splashDone = true; splash.remove(); }, 800); }, 250);
+    setTimeout(() => { splash.classList.add('weg'); setTimeout(() => { window.splashDone = true; splash.style.zIndex = -1; }, 800); }, 250);
   } catch (e) {
     console.error(e);
     splashReport(0, (de ? 'Fehler: ' : 'Error: ') + (e?.message === 'WebGL2 fehlt'

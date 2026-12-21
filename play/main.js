@@ -21,7 +21,9 @@ function fit() {
 // ── Fuer das Spiel (WebProgram, Shim/Windowing.cs) ──────────────────────
 export function width() { fit(); return canvas.width; }
 export function height() { fit(); return canvas.height; }
-export function setTitle(t) { document.title = t; }
+// Der Seitentitel steht in index.html und bleibt. Das Spiel meldet hier den Titel seines Fensters,
+// der im Browser nur den Namen der Seite verdecken wuerde.
+export function setTitle() { }
 export function setPointerLock(on) {
     wantLock = on;
     if (on && document.pointerLockElement !== canvas) {
