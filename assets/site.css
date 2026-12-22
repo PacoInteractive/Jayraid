@@ -8,7 +8,7 @@ body {
 }
 a { color: #a7b4ff; text-decoration: none; }
 a:hover { text-decoration: underline; }
-img { max-width: 100%; height: auto; }
+img, video { max-width: 100%; height: auto; }
 h1, h2, h3 { color: #fff; }
 h1 { font-size: 30px; margin: 0 0 12px; }
 h2 { display: flex; align-items: center; gap: 8px; font-size: 21px; margin: 0 0 14px; }
@@ -56,6 +56,9 @@ h3 { font-size: 16px; margin: 20px 0 2px; }
   text-shadow: 1px 1px 1px rgba(0, 0, 0, .4);
   cursor: pointer;
 }
+a.buy { display: block; text-decoration: none; }
+.buy.alt { padding: 9px 0; background: linear-gradient(#4a4a4d, #333336); border-color: #222; font-size: 24px; }
+.buy.alt:hover { background: linear-gradient(#58585c, #3d3d40); }
 .buy:hover { background: linear-gradient(#ffb455, #f08c1e); }
 .buy:disabled { background: #555; border-color: #444; color: #999; cursor: default; }
 .tester-os.warn, #tester-os.warn { color: #ffb04a; }

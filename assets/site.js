@@ -84,8 +84,8 @@
         hex(document.getElementById("news-name"));
         document.getElementById("news-date").textContent = v.datum + (t[0] ? ", " + t[0] : "");
         document.getElementById("news-text").textContent = t[1];
-        document.getElementById("version").textContent = v.nameEn || v.name;
       }
+      if (v && document.getElementById("version")) document.getElementById("version").textContent = v.nameEn || v.name;
       var rows = document.getElementById("versions");
       all.filter(function (x) { return x !== v; }).slice(0, 3).forEach(function (x) {
         if (!rows) return;
@@ -108,7 +108,8 @@
   var band = document.getElementById("discord");
   if (band && !cfgLinks.discord) band.hidden = true;
 
-  // ── The closed alpha: 50 tester places (Cloudflare Worker, see config.js) ──
+  // ── The full game: every click gets a code and the launcher (Cloudflare Worker, see config.js) ──
+  // Die Beta ist offen: kein Zaehler mehr auf der Seite. Die Grenze im Worker gilt noch, bis sie dort angehoben ist.
   var cfg = window.JAYRAID || {};
   var api = (cfg.testerApi || "").replace(/\/$/, "");
   // Nur beim Testen auf diesem PC: ?api=http://localhost:8787 statt des echten Zaehlers.
@@ -123,13 +124,13 @@
   if (cfg.preview) document.getElementById("preview-link").href = cfg.preview;
 
   function showCells(total, free) {
-    countEl.textContent = "So far " + (total - free) + " of " + total + " tester places are taken.";
+    if (countEl) countEl.textContent = "";
   }
 
   function full(total) {
     showCells(total, 0);
     claim.disabled = true;
-    textEl.textContent = "All " + total + " places are taken. Thanks to everyone who joined!";
+    textEl.textContent = "The download is closed for a moment. Ask on the Discord, I'll open it again soon.";
     document.getElementById("preview").hidden = !cfg.preview;
   }
 
@@ -176,7 +177,7 @@
   }
 
   var refusals = {
-    anschluss: "This connection already has its tester places. If you lost your code, open this page in the browser you used before.",
+    anschluss: "This connection already has a code. If you lost it, open this page in the browser you used before.",
     warten: "Many people are joining right now. Please try again in a few minutes.",
     pruefung: "Please complete the check above the button and try again."
   };
@@ -186,7 +187,7 @@
     showCells(50, 50);
     countEl.textContent = "";
     claim.disabled = true;
-    textEl.textContent = "The tester places open soon.";
+    textEl.textContent = "The download opens soon.";
   } else {
     fetch(api + "/stand", { cache: "no-store" })
       .then(function (r) { return r.json(); })

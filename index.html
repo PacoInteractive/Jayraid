@@ -63,7 +63,7 @@
 </script>
 <meta name="theme-color" content="#111112">
 <link rel="icon" href="assets/symbol.png">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
 
@@ -87,20 +87,23 @@
 
 <div class="hero" id="play">
   <div class="hero-left">
-    <img class="shot" src="images/start.jpg" alt="A giant fallen sabre glowing red in a burning crater under a lightning sky" width="2000" height="1125">
+    <!-- Kurzer Clip aus dem Spiel (images/hero-loop.mp4, 14 s, ohne Ton); das Standbild ist das Poster. -->
+    <video class="shot" src="images/hero-loop.mp4" poster="images/hero-loop.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="A short look at the game: a forest coast, autumn trees below a mountain, a frozen shipwreck, tall grass, a watchtower and the bell creature"></video>
     <h1 class="title"><span data-hex="22" data-shadow>Jayraid, a sandbox built from hexagons</span></h1>
-    <p>Jayraid is a voxel game where every block is a hexagon. You can build, dig, get on a ship or go looking for trouble in the caves. There's no story to follow and nobody tells you what to do next. <span class="hl" id="tester-count">50 tester places</span></p>
+    <p>Jayraid is a voxel game where every block is a hexagon. You can build, dig, get on a ship or go looking for trouble in the caves. Nobody tells you what to do next. I make it on my own, and while it's in beta it's free.<span class="hl" id="tester-count" hidden></span></p>
   </div>
 
-  <!-- Die geschlossene Beta: 50 Tester-Plaetze (Cloudflare Worker, siehe config.js). -->
+  <!-- Zwei Wege ins Spiel: zuerst der Browser, dann der Download (Code ueber den Cloudflare Worker, siehe config.js). -->
   <div class="hero-right" id="tester">
     <img class="mark" src="assets/symbol.png" alt="" width="150" height="150">
-    <p><button class="buy" id="claim" type="button"><span data-hex="28" data-shadow>Claim a place!</span></button></p>
-    <p id="tester-text">Closed beta, 50 free places.</p>
-    <p><b>Play Jayraid</b> <span id="version">Beta 1.29.0</span><br><span id="tester-os">Windows 10/11 | <a href="mac/">Mac</a> | <a href="play/">In browser</a></span></p>
-    <p class="small" id="preview" hidden>All places gone? Try <a id="preview-link" href="#" rel="noopener">the browser preview</a>.</p>
+    <p><a class="buy" href="play/"><span data-hex="24" data-shadow>Play in browser</span></a></p>
+    <p class="small">One island, right here. Nothing to install.</p>
+    <p><button class="buy alt" id="claim" type="button"><span data-hex="20" data-shadow>Get the full game</span></button></p>
+    <p id="tester-text">The whole world, free while it's in beta. You get the launcher and a code, no sign up.</p>
+    <p><b>Jayraid</b> <span id="version">Beta 1.29.0</span><br><span id="tester-os">Windows 10/11 | <a href="mac/">Mac</a> (early)</span></p>
+    <p class="small" id="preview" hidden>Try <a id="preview-link" href="play/">the browser version</a> in the meantime.</p>
     <div class="done" id="tester-done" hidden>
-      <p>You are tester <b id="done-nr">#1</b>. Your code:</p>
+      <p>You're in<span hidden id="done-nr"></span>. Your code:</p>
       <p class="code" id="done-code">JAYR-XXXX-XXXX-XXXX</p>
       <p><a id="done-file" href="#" download="Jayraid-Tester-Code.txt">Save code file</a> | <a id="done-launcher" href="update/Jayraid-Launcher.zip" download>Download launcher</a></p>
       <p class="small">Unpack, start, enter your code.</p>
@@ -127,13 +130,16 @@
     <p>Or write me: <a href="mailto:jayraid.net@gmail.com">jayraid.net@gmail.com</a>.</p>
   </section>
 
-  <!-- site.js fuellt die neueste Version und die Liste aus update/blockwelt-versionen.json. -->
+  <!-- Von Hand, wie news.html: nur groessere Neuigkeiten in Worten, keine Versionsliste. -->
   <section id="news">
     <h2><span data-hex="18">News</span></h2>
-    <p class="entry"><a href="news.html"><span id="news-name" data-hex="13">Beta 1.29.0</span></a><br><span class="small" id="news-date">20.12.2026, Discord status</span></p>
-    <p id="news-text">The launcher and every new world now open with a floating island cut from the real world. Its columns rise out of the dark, then grass and trees grow and the sea fills up.</p>
-    <ul class="versions" id="versions"></ul>
-    <p><a href="news.html">All news</a></p>
+    <p class="entry"><a href="news.html"><span data-hex="13">Jayraid runs on the Mac</span></a><br><span class="small">19 December 2026</span></p>
+    <p>There is a launcher for the Mac now. It's early, so please tell me what breaks.</p>
+    <p class="entry"><a href="news.html"><span data-hex="13">New sounds</span></a><br><span class="small">19 December 2026</span></p>
+    <p>Divers breathe in when they wind up for a hit, so you can hear it coming.</p>
+    <p class="entry"><a href="news.html"><span data-hex="13">Divers find their way</span></a><br><span class="small">12 December 2026</span></p>
+    <p>Hiding behind a wall used to work pretty well. Not anymore.</p>
+    <p><a href="news.html">All news</a> · <a href="changelog.html">Every small change</a></p>
   </section>
 
   <section id="about">
