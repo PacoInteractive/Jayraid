@@ -2,6 +2,10 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.30.1 · 24.12.2026 · Placed blocks stay, leaves no longer float
+
+Fixed: alpine roses, powder kegs, tall grass, beach finds and fallen leaves that you placed are still there after you load the world. Fixed: no more leaves or half treetops hanging in the air around the fallen sabre, houses and camps (treetops in new worlds). Fixed: items no longer get lost when your inventory is full. Fixed: divers no longer appear in the middle of a stream. Changed: a damaged world is repaired or loaded from its previous copy, and the game tells you when saving does not work.
+
 ## Beta 1.30.0 · 24.12.2026 · Christmas
 
 New: the Christmas mode, available until the morning of December 26. In the middle of the snow stands a giant fir tree with a glowing chain of lights and a star, and divers in Santa hats keep throwing new blocks up as decorations. It snows all the time, snowy grass covers everything, nobody attacks, the divers cannot be hurt and everything can be mined. Worlds you create during this time are yours forever.
