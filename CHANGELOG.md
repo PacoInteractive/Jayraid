@@ -2,6 +2,10 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.30.0 · 24.12.2026 · Christmas
+
+New: the Christmas mode, available until the morning of December 26. In the middle of the snow stands a giant fir tree with a glowing chain of lights and a star, and divers in Santa hats keep throwing new blocks up as decorations. It snows all the time, snowy grass covers everything, nobody attacks, the divers cannot be hurt and everything can be mined. Worlds you create during this time are yours forever.
+
 ## Beta 1.29.0 · 20.12.2026 · Discord status
 
 New: if Discord runs on your PC, your friends there see that you play Jayraid, in which mode and what is going on, like a blood moon raid or being deep in the caves. You can turn it off in the options under Game.
