@@ -1,6 +1,6 @@
 {
   "spiel": "Jayraid",
-  "erstellt": "2026-12-24T17:38:20.2470652+01:00",
+  "erstellt": "2026-12-26T12:54:17.6276191+01:00",
   "neueste": "2026-12-24-nichts-schwebt",
   "versionen": [
     {
@@ -897,10 +897,10 @@
     }
   ],
   "launcher": {
-    "version": "1.9.2",
+    "version": "1.10.0",
     "paket": "Jayraid-Launcher.zip",
-    "paketSha256": "68cbe2c753d7dd26a21cfcbaa764492d915884ca5a4f6e371f9b640a438e5a8b",
-    "groesse": 61213668
+    "paketSha256": "1340ba6bb000b76b444d76ac5bea5d97fc2231b08606c78f3459a00d40d6ecc2",
+    "groesse": 61215729
   },
   "medien": [
     {
@@ -918,5 +918,6 @@
       "sha256": "ce1760fc81634cebdb7e606f6d200ce6155f80bda1a88c9604404b1694d0d819",
       "groesse": 44840159
     }
-  ]
+  ],
+  "archivSha256": "8bacbd8494c1361ad8cf03541d4087d0e891c9f84bbcb6f808e2a464df327af1"
 }
