@@ -2,6 +2,10 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.30.3 · 26.12.2026 · Version on photos
+
+Changed: new screenshots remember which version they were taken in, and the launcher shows it next to the date. Older ones still show only the date.
+
 ## Beta 1.30.2 · 26.12.2026 · Field of view starts at 80
 
 Changed: the field of view now starts at 80 degrees instead of 95. If your options are already saved, your value stays.

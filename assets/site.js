@@ -142,6 +142,8 @@
     file.href = URL.createObjectURL(new Blob([r.datei], { type: "text/plain" }));
     claim.hidden = true;
     textEl.hidden = true;
+    var have = document.getElementById("have-code");
+    if (have) have.hidden = true;
     document.getElementById("tester-done").hidden = false;
     // Gleich beides: erst die Code-Datei, dann den Launcher.
     file.click();
