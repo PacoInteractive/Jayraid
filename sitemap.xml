@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Liste der Seiten fuer Google. In der Google Search Console unter "Sitemaps" diese Adresse eintragen:
      https://jayraid.com/sitemap.xml -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://jayraid.com/</loc></url>
   <url><loc>https://jayraid.com/play/</loc></url>
   <url><loc>https://jayraid.com/mac/</loc></url>
@@ -9,10 +9,148 @@
   <url><loc>https://jayraid.com/creatures.html</loc></url>
   <url><loc>https://jayraid.com/download.html</loc></url>
   <url><loc>https://jayraid.com/news.html</loc></url>
-  <url><loc>https://jayraid.com/gallery.html</loc></url>
+  <url><loc>https://jayraid.com/gallery.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/gallery/01-sunset-coast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/02-green-coast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/03-autumn-mountain.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/04-frost-dusk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/05-frost-ship.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/06-frost-stars.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/07-golden-grass.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/08-beach-shells.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/09-red-river.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/10-watchtower.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/11-tower-dusk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/12-night-sea.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/13-bell-creature.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/14-cave-fire.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/15-autumn-path.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/16-snowfall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/17-frost-coast.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/18-tall-grass-sun.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/19-snow-peak.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/gallery/20-beach-rays.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/shot-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/shot-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/shot-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/shot-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/shot-5.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://jayraid.com/hexagons.html</loc></url>
   <url><loc>https://jayraid.com/blood-moon.html</loc></url>
   <url><loc>https://jayraid.com/press.html</loc></url>
   <url><loc>https://jayraid.com/changelog.html</loc></url>
   <url><loc>https://jayraid.com/privacy.html</loc></url>
+  <url><loc>https://jayraid.com/screenshots-sunset.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-22.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-24.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-25.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-26.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-27.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-28.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-29.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-30.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-31.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-32.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-sunset-33.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://jayraid.com/screenshots-autumn.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-autumn-19.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://jayraid.com/screenshots-winter.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-winter-15.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://jayraid.com/screenshots-coast.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-coast-18.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://jayraid.com/screenshots-mountains.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-mountains-09.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://jayraid.com/screenshots-night.html</loc>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-night-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-night-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-night-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-night-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-night-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jayraid.com/images/screens/jayraid-night-06.jpg</image:loc></image:image>
+  </url>
 </urlset>
