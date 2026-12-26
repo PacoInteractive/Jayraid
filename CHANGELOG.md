@@ -2,6 +2,14 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.31.0 · 26.12.2026 · Key bindings
+
+New: every key except Esc can be changed. Under Settings, Keys each action has two places, mouse buttons included. A key that is already taken moves over, and the menu tells you what lost it. Changed: hints in the game always name the key you picked.
+
+## Beta 1.30.4 · 26.12.2026 · Plop
+
+Changed: picking up a block now goes plop.
+
 ## Beta 1.30.3 · 26.12.2026 · Version on photos
 
 Changed: new screenshots remember which version they were taken in, and the launcher shows it next to the date. Older ones still show only the date.
