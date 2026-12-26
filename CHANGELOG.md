@@ -2,6 +2,10 @@
 
 Every version of Jayraid, newest first. Since 28 October 2026 the versions are called **Beta 1.x.y**, before that **Alpha 1.x.y**. New content raises the middle number, a pure fix the last one.
 
+## Beta 1.30.2 · 26.12.2026 · Field of view starts at 80
+
+Changed: the field of view now starts at 80 degrees instead of 95. If your options are already saved, your value stays.
+
 ## Beta 1.30.1 · 24.12.2026 · Placed blocks stay, leaves no longer float
 
 Fixed: alpine roses, powder kegs, tall grass, beach finds and fallen leaves that you placed are still there after you load the world. Fixed: no more leaves or half treetops hanging in the air around the fallen sabre, houses and camps (treetops in new worlds). Fixed: items no longer get lost when your inventory is full. Fixed: divers no longer appear in the middle of a stream. Changed: a damaged world is repaired or loaded from its previous copy, and the game tells you when saving does not work.
